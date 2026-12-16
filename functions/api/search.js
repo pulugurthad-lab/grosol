@@ -1,7 +1,13 @@
+import { requireUser, loginRequired, ensureDb, hit, tooMany } from '../../lib/auth.js';
 import { config, searchSerpApi, searchMock, buildProducts, json } from '../../lib/search.js';
 
 export async function onRequestGet(ctx) {
   const { request, env } = ctx;
+  const user = await requireUser(request, env);
+  if (!user) return loginRequired();
+  await ensureDb(env);
+  const rl = await hit(env, 'search:' + user.id, 60, 600);
+  if (!rl.ok) return tooMany(rl.retryAfter);
   const url = new URL(request.url);
   const q = (url.searchParams.get('q') || '').trim().slice(0, 100);
   if (!q) return json({ error: 'Type something to search.' }, 400);

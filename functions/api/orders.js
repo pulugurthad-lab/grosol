@@ -1,8 +1,15 @@
-import { json } from '../../lib/search.js';
+import { json, requireUser, loginRequired, ensureDb, postAllowed, hit, tooMany } from '../../lib/auth.js';
 
-// Needs a KV namespace bound as ORDERS (see README). Optional secret ADMIN_TOKEN to list orders.
+// POST /api/orders          place an order (login required)
+// GET  /api/orders/mine     the logged-in user's orders
+// GET  /api/orders          all orders, with "Authorization: Bearer <ADMIN_TOKEN>"
 export async function onRequestPost({ request, env }) {
-  if (!env.ORDERS) return json({ error: 'Order storage is not set up yet.' }, 500);
+  const user = await requireUser(request, env);
+  if (!user) return loginRequired();
+  if (!postAllowed(request)) return json({ error: 'Request blocked.' }, 403);
+  await ensureDb(env);
+  const rl = await hit(env, 'order:' + user.id, 20, 3600);
+  if (!rl.ok) return tooMany(rl.retryAfter);
   if (Number(request.headers.get('content-length') || 0) > 50000) return json({ error: 'Order too large.' }, 413);
   let b; try { b = await request.json(); } catch { return json({ error: 'Invalid request.' }, 400); }
   b = b || {};
@@ -22,25 +29,28 @@ export async function onRequestPost({ request, env }) {
   if (clean.some(i => !(i.price > 0) || !i.title)) errs.push('items');
   if (errs.length) return json({ error: 'Please check: ' + [...new Set(errs)].join(', ') }, 400);
 
-  const n = crypto.getRandomValues(new Uint32Array(1))[0] % 900000 + 100000;
-  const id = 'GRO' + n;
+  const id = 'GRO' + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000 + 100000);
   const total = clean.reduce((s, i) => s + i.price * i.qty, 0);
   // Prices come from the browser. Before buying from the store, re-check the live price,
   // and collect payment through a gateway (see README).
-  await env.ORDERS.put('order:' + id, JSON.stringify({
-    id, at: new Date().toISOString(), status: 'new', test: env.TEST_MODE !== 'false', name: String(b.name).slice(0, 100), phone: b.phone,
-    address: { line: String(b.line).slice(0, 200), city: String(b.city).slice(0, 80), pin: b.pin },
-    pay: String(b.pay || '').slice(0, 30), items: clean, total
-  }));
+  await env.DB.prepare('INSERT INTO orders (id, user_id, created_at, status, test, total, data) VALUES (?, ?, ?, ?, ?, ?, ?)')
+    .bind(id, user.id, Math.floor(Date.now() / 1000), 'new', env.TEST_MODE !== 'false' ? 1 : 0, total, JSON.stringify({
+      name: String(b.name).slice(0, 100), phone: b.phone, pay: String(b.pay || '').slice(0, 30),
+      address: { line: String(b.line).slice(0, 200), city: String(b.city).slice(0, 80), pin: b.pin }, items: clean })).run();
   return json({ id, total });
 }
 
-// GET /api/orders with header "Authorization: Bearer <ADMIN_TOKEN>" lists the latest orders.
 export async function onRequestGet({ request, env }) {
-  if (!env.ADMIN_TOKEN || !env.ORDERS) return json({ error: 'Not found' }, 404);
+  const path = new URL(request.url).pathname;
+  if (path.endsWith('/mine')) {
+    const user = await requireUser(request, env);
+    if (!user) return loginRequired();
+    const rows = await env.DB.prepare('SELECT id, created_at, status, test, total, data FROM orders WHERE user_id = ? ORDER BY created_at DESC LIMIT 50').bind(user.id).all();
+    return json({ orders: (rows.results || []).map(r => ({ id: r.id, at: r.created_at, status: r.status, test: !!r.test, total: r.total, ...JSON.parse(r.data) })) });
+  }
+  if (!env.ADMIN_TOKEN || !env.DB) return json({ error: 'Not found' }, 404);
   if (request.headers.get('Authorization') !== 'Bearer ' + env.ADMIN_TOKEN) return json({ error: 'Unauthorized' }, 401);
-  const list = await env.ORDERS.list({ prefix: 'order:', limit: 100 });
-  const orders = (await Promise.all(list.keys.map(k => env.ORDERS.get(k.name, 'json')))).filter(Boolean);
-  orders.sort((a, b) => (a.at < b.at ? 1 : -1));
-  return json({ orders });
+  await ensureDb(env);
+  const rows = await env.DB.prepare('SELECT o.id, o.created_at, o.status, o.test, o.total, o.data, u.email AS email FROM orders o LEFT JOIN users u ON u.id = o.user_id ORDER BY o.created_at DESC LIMIT 200').all();
+  return json({ orders: (rows.results || []).map(r => ({ id: r.id, at: r.created_at, status: r.status, test: !!r.test, total: r.total, email: r.email, ...JSON.parse(r.data) })) });
 }

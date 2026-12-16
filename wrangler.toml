@@ -6,8 +6,9 @@ compatibility_date = "2025-01-01"
 [assets]
 directory = "./public"
 binding = "ASSETS"
-run_worker_first = ["/api/*"]
+run_worker_first = ["/api/*", "/.well-known/*"]
 
-# Cloudflare creates this storage for you on the first deploy (no ID needed).
-[[kv_namespaces]]
-binding = "ORDERS"
+# Users, sessions and orders live in a D1 (SQL) database.
+# Cloudflare creates it for you on the first deploy (no ID needed); the tables are created automatically.
+[[d1_databases]]
+binding = "DB"

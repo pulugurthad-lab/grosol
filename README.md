@@ -21,14 +21,55 @@ Create a repository and upload this whole folder. The top level must show `funct
 1. Cloudflare dashboard, Workers & Pages, Create, import a repository, pick yours.
 2. Leave the build command empty. Keep the deploy command `npx wrangler deploy`.
 3. Open `wrangler.toml` and make `name` match the project name shown in Cloudflare exactly.
-4. Deploy. The first deploy also creates the `ORDERS` storage automatically.
+4. Deploy. The first deploy also creates the `DB` database (D1) automatically, and the tables
+   (users, sessions, orders) are created the first time anyone uses the site.
 
 ## 3. Add secrets (project, Settings, Variables and Secrets)
 - `SERPAPI_KEY` (secret) switches from sample results to live results.
-- `ADMIN_TOKEN` (secret) lets you list orders.
+- `ADMIN_TOKEN` (secret) lets you list all orders.
 - Optional: `ALLOWED_STORES`, `COUNTRY`, `TEST_MODE`.
-Redeploy after changing them. Secrets are kept across deploys; everything else (bindings) lives in
-`wrangler.toml`, which is the source of truth.
+Redeploy after changing them.
+
+## Accounts and login
+Everything in Gro needs an account. The login screen shows first; search, compare and orders are
+refused by the server unless the visitor is logged in, so nobody can use your search credits
+without signing up.
+
+- **Sign up** needs a name, email and a password (at least 8 characters, a letter and a number, not a
+  commonly used password). **Log in** needs the email and password.
+- **Passwords** are never stored. Each one is scrambled with PBKDF2-SHA256 (100,000 rounds, the maximum
+  Cloudflare Workers allows) and a random salt.
+- **Sessions** use a random 256-bit token in an HttpOnly, Secure, SameSite cookie for 30 days. Only a
+  hash of the token is stored, so a leaked database cannot be used to log in.
+- **Safety:** 5 wrong passwords per email and IP locks logins for 15 minutes; sign-ups, searches and
+  orders are rate limited per user or IP; all writes need the same-site header and JSON, which blocks
+  cross-site forgery; wrong email and wrong password show the same message.
+- **Account page:** order history, change password (logs out other devices), log out, delete account.
+- If hashing hits Cloudflare's free-plan CPU limit (errors on sign-up or login), switch the Worker to
+  the Paid plan; do not lower the number of rounds.
+
+Not included yet (needs an email service such as Resend or Cloudflare Email): email verification and
+"forgot password". Anyone can currently sign up with any email address.
+
+## See your orders
+```
+curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE.workers.dev/api/orders
+```
+Or use the D1 database page in the Cloudflare dashboard.
+
+## Legal pages, footer and brand
+- `public/terms.html`, `privacy.html` and `delete-account.html` are drafts for **Gro Sol Private Limited**.
+  Every yellow `[bracket]` (CIN, address, grievance officer, emails, courts) must be filled in, a lawyer
+  should review the text, and the yellow "Draft" box at the top of each page must be deleted before launch.
+  The footer on the site and the login screen link to them. Google Play needs the privacy and delete pages.
+- Logo files are in `public/brand/` (SVG and PNG). The full kit with app icons is in the separate
+  `gro-logo-kit.zip`.
+- `lib/assetlinks.js` holds the Android app-link fingerprint (see the Play Store guide).
+- `public/sw.js` and `offline.html` make Gro work as an installable app; `/api/` is never cached.
+
+## Install as an app
+The site has a web app manifest and icons, so on a phone you can use "Add to Home Screen" and Gro opens
+like an app. A store app (Play Store or App Store) would need a separate wrapper project.
 
 ## Your own Gro Collection (house brand)
 Items from your own store live in `public/gro-collection.json`, and their photos in `public/gro/`.
@@ -47,7 +88,7 @@ To add or change an item:
 The six items provided are placeholders with sample artwork. Replace them with your real products.
 
 ## Look, 3D hero and interactions
-- Colours are coral and peach on white (the top strip is a peach-to-yellow gradient); the lowest price keeps its glowing green border. To change
+- Look: white page, pink buttons, neon lime and yellow accents (top strip, selected chips, savings badges), and the lowest price keeps its glowing green border. Fonts are Inter for text and Assistant for headings, close to the type used by Nykaa and Myntra (Myntra's own font, Whitney, is paid and not included). To change
   the main colour, edit the line starting `:root[data-palette="blue"]` in `public/index.html`
   (the name is historical) and the `--accent` value near the end of the style block.
 - The home page hero is a real 3D scene (a shopping cart, gift box, bag and rupee coins) drawn with
@@ -87,9 +128,9 @@ Suggested order:
 1. Deploy with no `SERPAPI_KEY` and click through everything on your phone and computer.
 2. Add `SERPAPI_KEY`, redeploy, and search 10 to 15 real products. Check the images, prices and stores.
 3. Share the link with 3 to 5 friends and ask them to search, add to cart and place a test order.
-4. Look at the saved orders (see below) and note anything that confused them.
+4. Look at the saved orders  and note anything that confused them.
 
-## 4. Protect the search
+## Protect the search
 Each search can cost money with your search provider. Add a Cloudflare rate-limiting rule
 (Security, WAF, Rate limiting rules) for the path `/api/search`, for example 30 requests per
 minute per IP. Results are already cached for 10 minutes.
@@ -98,7 +139,7 @@ minute per IP. Results are already cached for 10 minutes.
 ```
 curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE.pages.dev/api/orders
 ```
-Or open the KV namespace in the dashboard.
+Or open the D1 database in the Cloudflare dashboard.
 
 ## Run it on your computer
 ```
@@ -111,6 +152,6 @@ Then open the address Wrangler prints. Orders are stored in a local simulation.
 ## Before real customers
 - Add a payment gateway (Razorpay or Cashfree). No money is collected today.
 - Re-check the live price with the store before buying; the order API trusts the browser's price.
-- Move orders to a proper database (Cloudflare D1) as volume grows; KV is fine to start.
+- Back up your D1 database regularly (Cloudflare has a built-in export), and add a privacy policy and terms page, because you now store names and emails.
 - You will need GST registration, a returns policy and support as the seller.
 - Check your search provider's current field names, pricing and terms before launch.
