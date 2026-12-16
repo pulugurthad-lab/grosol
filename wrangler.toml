@@ -1,0 +1,4 @@
+# Used for local development only (npm run dev).
+# Do NOT add pages_build_output_dir here: that would make Cloudflare use this file for production.
+name = "gro"
+compatibility_date = "2025-01-01"

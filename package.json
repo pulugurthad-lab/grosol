@@ -1,0 +1,12 @@
+{
+  "name": "gro-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev public --kv ORDERS"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+SERPAPI_KEY=
+ADMIN_TOKEN=change-me
+# ALLOWED_STORES=amazon,flipkart,nykaa,myntra
