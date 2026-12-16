@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler pages dev public --kv ORDERS"
+    "dev": "wrangler dev"
   },
   "devDependencies": {
     "wrangler": "^4"

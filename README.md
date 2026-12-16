@@ -1,6 +1,6 @@
 # Gro on Cloudflare Pages + GitHub
 
-Static storefront in `public/`, backend as Cloudflare Pages Functions in `functions/`.
+Static storefront in `public/`, backend as Cloudflare Cloudflare Workers code (handlers in `functions/api/`, wired up in `src/worker.js`).
 
 ```
 public/index.html        the storefront
@@ -14,24 +14,69 @@ With no key set, search returns clearly labelled **sample results**, so you can 
 everything first.
 
 ## 1. Put it on GitHub
-Create a new repository and upload this whole folder (or `git init`, `git add .`, `git commit`,
-`git push`). The `.gitignore` already keeps secrets out. Never commit your API key.
+Create a repository and upload this whole folder. The top level must show `functions`, `lib`,
+`public`, `src`, `package.json` and `wrangler.toml`. Never commit your API key.
 
-## 2. Connect it to Cloudflare Pages
-1. Cloudflare dashboard, then **Workers & Pages**, then **Create**, then **Pages**, then **Connect to Git**.
-2. Choose your repository.
-3. Framework preset: **None**. Build command: leave empty. Build output directory: `public`.
-4. **Save and Deploy**. The `functions` folder at the root is picked up automatically.
+## 2. Connect it to Cloudflare (Workers with static assets)
+1. Cloudflare dashboard, Workers & Pages, Create, import a repository, pick yours.
+2. Leave the build command empty. Keep the deploy command `npx wrangler deploy`.
+3. Open `wrangler.toml` and make `name` match the project name shown in Cloudflare exactly.
+4. Deploy. The first deploy also creates the `ORDERS` storage automatically.
 
-Cloudflare renames menu items from time to time. If a label differs, look for the same idea in the
-Pages project's Settings.
+## 3. Add secrets (project, Settings, Variables and Secrets)
+- `SERPAPI_KEY` (secret) switches from sample results to live results.
+- `ADMIN_TOKEN` (secret) lets you list orders.
+- Optional: `ALLOWED_STORES`, `COUNTRY`, `TEST_MODE`.
+Redeploy after changing them. Secrets are kept across deploys; everything else (bindings) lives in
+`wrangler.toml`, which is the source of truth.
 
-## 3. Add settings (Pages project, Settings)
-- **Variables and Secrets**, Production: add `SERPAPI_KEY` (secret) to switch from sample results to
-  live results. Optional: `ADMIN_TOKEN` (secret) to list orders, `ALLOWED_STORES`, `COUNTRY`.
-- **Storage**: create a **KV namespace** (e.g. `gro-orders`). Then in the Pages project's
-  **Bindings** (Functions), add a **KV namespace binding** with variable name `ORDERS`.
-- Redeploy after adding bindings or secrets.
+## Your own Gro Collection (house brand)
+Items from your own store live in `public/gro-collection.json`, and their photos in `public/gro/`.
+They appear on the home page, on the Gro Collection page, and at the top of matching searches, with
+a Details section (description and specifications) and their own price.
+
+To add or change an item:
+1. Upload square photos (about 1000 x 1000, `.jpg` or `.webp`) into `public/gro/`.
+2. Open `public/gro-collection.json` and copy one item. Change `id` (must be unique), `name`,
+   `category`, `sub`, `price`, `mrp` (the crossed-out price), `images` (for example
+   `["/gro/ring-1.jpg", "/gro/ring-2.jpg"]`), `tags` (extra words people may search), `description`
+   and `details` (any labels you like, such as Material, Weight, Care).
+3. Delete the line `"sample": true` so the "Sample item" label disappears.
+4. Commit to GitHub; Cloudflare redeploys by itself.
+
+The six items provided are placeholders with sample artwork. Replace them with your real products.
+
+## Look, 3D hero and interactions
+- Colours are coral and peach on white (the top strip is a peach-to-yellow gradient); the lowest price keeps its glowing green border. To change
+  the main colour, edit the line starting `:root[data-palette="blue"]` in `public/index.html`
+  (the name is historical) and the `--accent` value near the end of the style block.
+- The home page hero is a real 3D scene (a shopping cart, gift box, bag and rupee coins) drawn with
+  Three.js r128, loaded from cdnjs. Drag to turn it; tap an object to open that category. If the
+  script cannot load or the device has no WebGL, a simple CSS cube is shown instead.
+- Other interactions: product cards tilt toward the pointer, items fly into the cart when added,
+  a heart saves items (shown under Saved), recent searches appear on the home page, sections fade
+  in as you scroll, and a back-to-top button appears. Reduced-motion visitors get none of the animation.
+
+## 24-hour delivery categories
+The 24-hour delivery page lists 32 categories drawn from Zepto, Blinkit, Swiggy Instamart and BigBasket
+(fruits and vegetables, dairy, atta and dals, munchies, cleaning, pet care, electricals, puja, and more).
+Tapping a tile searches that category; under the tiles there are direct links to search it on each
+quick-delivery store. The list lives in the `QUICK` array in `public/index.html`: add, rename or remove
+tiles there. Stores such as Zepto and Blinkit do not publish product feeds, so full catalogues and
+live quick-delivery prices need a partnership or official API from each store. Alcohol and tobacco
+categories are deliberately left out.
+
+## Medicines, 24-hour delivery and gifts
+- **Medicines:** results from pharmacies (Tata 1mg, PharmEasy, Apollo Pharmacy, Netmeds) show a
+  "Buy at <pharmacy>" button that opens the pharmacy's own page. Gro does not sell, stock or deliver
+  medicines, and a notice says so. Selling medicines yourself needs a drug licence, and prescription
+  medicines need a valid prescription, so talk to a lawyer or pharmacist before changing this.
+- **24-hour delivery:** stores such as Blinkit, Zepto, Swiggy Instamart, BigBasket and JioMart also
+  use "Buy at <store>", because they deliver within hours themselves. In live results, the delivery
+  text each store gives is shown, and the "Within 24 hours" filter keeps products with a fast offer.
+- To make Gro itself deliver within 24 hours, you need your own stock and riders. Items in
+  `public/gro-collection.json` are the right place for that; ask for a "delivers in 24 hours" label.
+- **Gifts:** compared across Amazon, Flipkart, Ferns N Petals and IGP, with Add to cart.
 
 ## Testing as a live user first
 The site starts in **test mode**: a banner says orders are not fulfilled and no payment is taken, and
@@ -61,7 +106,7 @@ npm install
 cp .dev.vars.example .dev.vars
 npm run dev
 ```
-Then open the address Wrangler prints. Orders are stored in a local KV simulation.
+Then open the address Wrangler prints. Orders are stored in a local simulation.
 
 ## Before real customers
 - Add a payment gateway (Razorpay or Cashfree). No money is collected today.

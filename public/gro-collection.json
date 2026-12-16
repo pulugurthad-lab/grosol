@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gro-001",
+    "name": "Gro twisted gold-tone hoop earrings",
+    "category": "Jewellery",
+    "sub": "Earrings",
+    "price": 449,
+    "mrp": 999,
+    "images": [
+      "/gro/hoops.svg"
+    ],
+    "tags": "earrings hoops gold twisted",
+    "description": "Lightweight twisted hoops with a warm gold-tone finish. Easy to wear from morning to night.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Closure": "Push-back",
+      "Weight": "12 g",
+      "Care": "Keep dry; avoid perfume and water"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-002",
+    "name": "Gro layered pearl necklace",
+    "category": "Jewellery",
+    "sub": "Necklaces",
+    "price": 699,
+    "mrp": 1499,
+    "images": [
+      "/gro/pearls.svg"
+    ],
+    "tags": "necklace pearl layered",
+    "description": "Faux-pearl strand with a gold-tone clasp, finished to sit neatly at the collarbone.",
+    "details": {
+      "Material": "Faux pearls, brass",
+      "Length": "18 in + 3 in extender",
+      "Weight": "28 g",
+      "Care": "Wipe with a soft dry cloth"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-003",
+    "name": "Gro textured bangles, set of 4",
+    "category": "Jewellery",
+    "sub": "Bangles",
+    "price": 549,
+    "mrp": 1199,
+    "images": [
+      "/gro/bangles.svg"
+    ],
+    "tags": "bangles set gold textured",
+    "description": "Four stackable bangles with mixed textures. Wear them together or one at a time.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Size": "2.6 in (fits most wrists)",
+      "Pieces": "4",
+      "Care": "Keep dry"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-004",
+    "name": "Gro adjustable solitaire ring",
+    "category": "Jewellery",
+    "sub": "Rings",
+    "price": 399,
+    "mrp": 899,
+    "images": [
+      "/gro/ring.svg"
+    ],
+    "tags": "ring solitaire adjustable",
+    "description": "A simple solitaire ring with an adjustable band, so it fits most fingers.",
+    "details": {
+      "Material": "Brass, cubic zirconia",
+      "Size": "Adjustable",
+      "Weight": "4 g",
+      "Care": "Avoid water and perfume"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-005",
+    "name": "Gro oxidised jhumka earrings",
+    "category": "Jewellery",
+    "sub": "Earrings",
+    "price": 349,
+    "mrp": 799,
+    "images": [
+      "/gro/jhumka.svg"
+    ],
+    "tags": "earrings jhumka oxidised ethnic",
+    "description": "Classic jhumkas with a traditional oxidised finish. Pairs well with kurtas and sarees.",
+    "details": {
+      "Material": "Alloy, oxidised finish",
+      "Closure": "Push-back",
+      "Weight": "18 g",
+      "Care": "Store in a pouch"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-006",
+    "name": "Gro gold-tone chain necklace",
+    "category": "Jewellery",
+    "sub": "Necklaces",
+    "price": 499,
+    "mrp": 1099,
+    "images": [
+      "/gro/chain.svg"
+    ],
+    "tags": "necklace chain gold",
+    "description": "A fine gold-tone chain that works on its own or layered with a pendant.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Length": "20 in",
+      "Weight": "9 g",
+      "Care": "Keep dry"
+    },
+    "sample": true
+  }
+]
