@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><rect width="600" height="600" fill="#F6EFE0"/>
+<path d="M205 110 L255 90 Q300 135 345 90 L395 110 L470 215 L420 250 L395 215 L405 520 L195 520 L205 215 L180 250 L130 215 Z" fill="#D9A21B" stroke="#9C7410" stroke-width="6" stroke-linejoin="round"/>
+<path d="M255 90 Q300 135 345 90 L335 185 L300 215 L265 185 Z" fill="#9C7410" opacity=".35"/>
+<path d="M300 135 V330" stroke="#9C7410" stroke-width="5" opacity=".55"/>
+<g fill="#fff" opacity=".9"><circle cx="300" cy="175" r="6"/><circle cx="300" cy="215" r="6"/><circle cx="300" cy="255" r="6"/></g>
+<path d="M200 505 H400" stroke="#E8CF7A" stroke-width="10"/>
+<text x="300" y="565" font-family="sans-serif" font-size="20" text-anchor="middle" fill="#9a8a5a">Sample photo · Mustard</text></svg>

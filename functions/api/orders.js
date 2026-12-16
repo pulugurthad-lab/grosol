@@ -24,7 +24,8 @@ export async function onRequestPost({ request, env }) {
   if (!items.length) errs.push('items');
   const clean = items.map(i => ({
     title: String(i.title || '').slice(0, 200), store: String(i.store || '').slice(0, 40), price: Number(i.price),
-    qty: Math.min(20, Math.max(1, Math.floor(Number(i.qty) || 1))), link: String(i.link || '').slice(0, 500)
+    qty: Math.min(20, Math.max(1, Math.floor(Number(i.qty) || 1))), link: String(i.link || '').slice(0, 500),
+    options: String(i.options || '').slice(0, 120)
   }));
   if (clean.some(i => !(i.price > 0) || !i.title)) errs.push('items');
   if (errs.length) return json({ error: 'Please check: ' + [...new Set(errs)].join(', ') }, 400);

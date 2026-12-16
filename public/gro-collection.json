@@ -17,7 +17,22 @@
       "Weight": "12 g",
       "Care": "Keep dry; avoid perfume and water"
     },
-    "sample": true
+    "sample": true,
+    "options": [
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Silver",
+            "hex": "#C0C4CC"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gro-002",
@@ -37,7 +52,17 @@
       "Weight": "28 g",
       "Care": "Wipe with a soft dry cloth"
     },
-    "sample": true
+    "sample": true,
+    "options": [
+      {
+        "name": "Length",
+        "values": [
+          "16 in",
+          "18 in",
+          "20 in"
+        ]
+      }
+    ]
   },
   {
     "id": "gro-003",
@@ -57,7 +82,31 @@
       "Pieces": "4",
       "Care": "Keep dry"
     },
-    "sample": true
+    "sample": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "2.2",
+          "2.4",
+          "2.6",
+          "2.8"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Rose gold",
+            "hex": "#E0A090"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gro-004",
@@ -77,7 +126,19 @@
       "Weight": "4 g",
       "Care": "Avoid water and perfume"
     },
-    "sample": true
+    "sample": true,
+    "options": [
+      {
+        "name": "Ring size",
+        "values": [
+          "12",
+          "14",
+          "16",
+          "18",
+          "20"
+        ]
+      }
+    ]
   },
   {
     "id": "gro-005",
@@ -117,6 +178,83 @@
       "Weight": "9 g",
       "Care": "Keep dry"
     },
+    "sample": true,
+    "options": [
+      {
+        "name": "Length",
+        "values": [
+          "18 in",
+          "20 in",
+          "24 in"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Silver",
+            "hex": "#C0C4CC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-007",
+    "name": "Gro cotton straight kurta",
+    "category": "Fashion",
+    "sub": "Women",
+    "price": 799,
+    "mrp": 1699,
+    "images": [
+      "/gro/kurta-maroon.svg",
+      "/gro/kurta-navy.svg",
+      "/gro/kurta-mustard.svg"
+    ],
+    "tags": "kurta kurti cotton women ethnic",
+    "description": "A soft cotton straight kurta with a simple placket and a gold-tone hem line. Easy to dress up or wear every day.",
+    "details": {
+      "Fabric": "100% cotton",
+      "Fit": "Straight, regular",
+      "Length": "Knee length",
+      "Care": "Machine wash cold, dry in shade"
+    },
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Maroon",
+            "hex": "#9B2242",
+            "image": "/gro/kurta-maroon.svg"
+          },
+          {
+            "name": "Navy",
+            "hex": "#27406E",
+            "image": "/gro/kurta-navy.svg"
+          },
+          {
+            "name": "Mustard",
+            "hex": "#D9A21B",
+            "image": "/gro/kurta-mustard.svg"
+          }
+        ]
+      }
+    ],
     "sample": true
   }
 ]

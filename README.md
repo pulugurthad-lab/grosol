@@ -57,6 +57,43 @@ curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE.workers.dev/a
 ```
 Or use the D1 database page in the Cloudflare dashboard.
 
+## Earning commission (affiliate links)
+Every price row has a **Buy** button. It opens `/api/go`, which logs the click and sends the shopper to the
+store with your affiliate ID added on the server. Set these in Cloudflare (Settings, Variables and Secrets), then redeploy:
+
+| Name | What it is |
+|---|---|
+| `AMAZON_TAG` | your Amazon Associates tracking ID, for example `grosol-21` |
+| `FLIPKART_AFFID` | your Flipkart affiliate ID |
+| `AFFILIATE_TEMPLATE` | optional wrapper for all other stores (EarnKaro, Cuelinks, vCommission), with `{url}` where the store address goes, for example `https://linksredirect.com/?cid=YOUR_ID&source=linkkit&url={url}` |
+
+- See clicks per store (last 30 days): `curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE/api/clicks`
+- Links go to each store's **search page** for the product (with your ID), unless the search provider returns a
+  direct product address on the store's own website, which is then used. Store search addresses are in
+  `lib/affiliate.js`; check each once and fix any that changed.
+- **Amazon rules to read before you rely on this:** the Associates Operating Agreement limits how Amazon prices and
+  ratings may be shown (it expects them to come from Amazon's own Product Advertising API or Creators API, not
+  from other sources) and requires the standard disclosure, a live approved account (3 qualifying sales within
+  180 days for new accounts) and no self-purchases. Prices on Gro come from a shopping-search provider, so for Amazon
+  items consider showing "Check price on Amazon" and using Amazon's API for price data. Breaking the rules can
+  close your Associates account and cancel unpaid commission.
+- Commission is earned only on purchases made through the **Buy** button. Orders placed with **Add to Gro cart**
+  are bought by Gro, which Amazon does not pay commission on.
+
+## Product pages, sizes and colours
+Tapping a product photo or name opens its page: photo gallery (hover to zoom), size and colour choices, every
+store's price with **Buy** and **Add to Gro cart**. Sizes and colours are required before adding to the cart and
+are saved on the order. For Gro Collection items set them in `public/gro-collection.json` under `options`
+(each option has a `name` and `values`; a colour value can have a `hex` and an `image`, which swaps the photo).
+For other stores' products, sizes shown are typical guesses from the product name; the store's own page is the
+source of truth, which is why **Buy** is the main button.
+
+## 3D hero
+The home page hero is a Three.js scene (a chrome cart with gifts, a gift box, a Gro shopping bag, rupee coins and
+sparkles) lit with studio reflections, with an intro drop-in, scroll parallax and click or drag interaction. If WebGL is
+not available a glossy CSS 3D price-card version is shown instead. Add `?debug3d` to the address to see the error
+message if the 3D scene does not appear.
+
 ## Legal pages, footer and brand
 - `public/terms.html`, `privacy.html` and `delete-account.html` are drafts for **Gro Sol Private Limited**.
   Every yellow `[bracket]` (CIN, address, grievance officer, emails, courts) must be filled in, a lawyer
