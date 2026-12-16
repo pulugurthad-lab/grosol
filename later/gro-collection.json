@@ -1,0 +1,260 @@
+[
+  {
+    "id": "gro-001",
+    "name": "GRO twisted gold-tone hoop earrings",
+    "category": "Jewellery",
+    "sub": "Earrings",
+    "price": 449,
+    "mrp": 999,
+    "images": [
+      "/gro/hoops.svg"
+    ],
+    "tags": "earrings hoops gold twisted",
+    "description": "Lightweight twisted hoops with a warm gold-tone finish. Easy to wear from morning to night.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Closure": "Push-back",
+      "Weight": "12 g",
+      "Care": "Keep dry; avoid perfume and water"
+    },
+    "sample": true,
+    "options": [
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Silver",
+            "hex": "#C0C4CC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-002",
+    "name": "GRO layered pearl necklace",
+    "category": "Jewellery",
+    "sub": "Necklaces",
+    "price": 699,
+    "mrp": 1499,
+    "images": [
+      "/gro/pearls.svg"
+    ],
+    "tags": "necklace pearl layered",
+    "description": "Faux-pearl strand with a gold-tone clasp, finished to sit neatly at the collarbone.",
+    "details": {
+      "Material": "Faux pearls, brass",
+      "Length": "18 in + 3 in extender",
+      "Weight": "28 g",
+      "Care": "Wipe with a soft dry cloth"
+    },
+    "sample": true,
+    "options": [
+      {
+        "name": "Length",
+        "values": [
+          "16 in",
+          "18 in",
+          "20 in"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-003",
+    "name": "GRO textured bangles, set of 4",
+    "category": "Jewellery",
+    "sub": "Bangles",
+    "price": 549,
+    "mrp": 1199,
+    "images": [
+      "/gro/bangles.svg"
+    ],
+    "tags": "bangles set gold textured",
+    "description": "Four stackable bangles with mixed textures. Wear them together or one at a time.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Size": "2.6 in (fits most wrists)",
+      "Pieces": "4",
+      "Care": "Keep dry"
+    },
+    "sample": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "2.2",
+          "2.4",
+          "2.6",
+          "2.8"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Rose gold",
+            "hex": "#E0A090"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-004",
+    "name": "GRO adjustable solitaire ring",
+    "category": "Jewellery",
+    "sub": "Rings",
+    "price": 399,
+    "mrp": 899,
+    "images": [
+      "/gro/ring.svg"
+    ],
+    "tags": "ring solitaire adjustable",
+    "description": "A simple solitaire ring with an adjustable band, so it fits most fingers.",
+    "details": {
+      "Material": "Brass, cubic zirconia",
+      "Size": "Adjustable",
+      "Weight": "4 g",
+      "Care": "Avoid water and perfume"
+    },
+    "sample": true,
+    "options": [
+      {
+        "name": "Ring size",
+        "values": [
+          "12",
+          "14",
+          "16",
+          "18",
+          "20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-005",
+    "name": "GRO oxidised jhumka earrings",
+    "category": "Jewellery",
+    "sub": "Earrings",
+    "price": 349,
+    "mrp": 799,
+    "images": [
+      "/gro/jhumka.svg"
+    ],
+    "tags": "earrings jhumka oxidised ethnic",
+    "description": "Classic jhumkas with a traditional oxidised finish. Pairs well with kurtas and sarees.",
+    "details": {
+      "Material": "Alloy, oxidised finish",
+      "Closure": "Push-back",
+      "Weight": "18 g",
+      "Care": "Store in a pouch"
+    },
+    "sample": true
+  },
+  {
+    "id": "gro-006",
+    "name": "GRO gold-tone chain necklace",
+    "category": "Jewellery",
+    "sub": "Necklaces",
+    "price": 499,
+    "mrp": 1099,
+    "images": [
+      "/gro/chain.svg"
+    ],
+    "tags": "necklace chain gold",
+    "description": "A fine gold-tone chain that works on its own or layered with a pendant.",
+    "details": {
+      "Material": "Brass, gold-plated",
+      "Length": "20 in",
+      "Weight": "9 g",
+      "Care": "Keep dry"
+    },
+    "sample": true,
+    "options": [
+      {
+        "name": "Length",
+        "values": [
+          "18 in",
+          "20 in",
+          "24 in"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Gold",
+            "hex": "#D4AF37"
+          },
+          {
+            "name": "Silver",
+            "hex": "#C0C4CC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gro-007",
+    "name": "GRO cotton straight kurta",
+    "category": "Fashion",
+    "sub": "Women",
+    "price": 799,
+    "mrp": 1699,
+    "images": [
+      "/gro/kurta-maroon.svg",
+      "/gro/kurta-navy.svg",
+      "/gro/kurta-mustard.svg"
+    ],
+    "tags": "kurta kurti cotton women ethnic",
+    "description": "A soft cotton straight kurta with a simple placket and a gold-tone hem line. Easy to dress up or wear every day.",
+    "details": {
+      "Fabric": "100% cotton",
+      "Fit": "Straight, regular",
+      "Length": "Knee length",
+      "Care": "Machine wash cold, dry in shade"
+    },
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      },
+      {
+        "name": "Colour",
+        "values": [
+          {
+            "name": "Maroon",
+            "hex": "#9B2242",
+            "image": "/gro/kurta-maroon.svg"
+          },
+          {
+            "name": "Navy",
+            "hex": "#27406E",
+            "image": "/gro/kurta-navy.svg"
+          },
+          {
+            "name": "Mustard",
+            "hex": "#D9A21B",
+            "image": "/gro/kurta-mustard.svg"
+          }
+        ]
+      }
+    ],
+    "sample": true
+  }
+]

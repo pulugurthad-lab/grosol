@@ -57,6 +57,17 @@ curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE.workers.dev/a
 ```
 Or use the D1 database page in the Cloudflare dashboard.
 
+## Pages and flow
+- **Home:** hero, five feature items, Shop by Category, Today's Top Deals and the Become a GRO Seller banner.
+- **Product > Compare Prices page:** opening a deal or a search result shows the stores side by side (Price Comparison and Price History tabs, wishlist, price alert). Each store has **Select** and **Go to Store**.
+- **Select > Product page:** the chosen store's price with photos, size and colour, quantity, **Add to Cart** and **Buy Now**, and delivery details. **Buy Now** goes straight to the delivery form.
+- **Deals page:** all deals, Direct Buy on GRO (GRO Noise Pro), and trending searches.
+- **Sell on GRO page:** how it works, the application form and the dashboard preview.
+- Browser Back and Forward work between these pages.
+- **Login and sign up:** visitors can look around first. The header has **Log in** and **Sign up** buttons. Searching, browsing categories, applying to sell and placing an order ask the visitor to log in. On phones a welcome screen offers Get Started / Sign In.
+- **GRO Collection** is switched off for now. Its files are saved in `later/` outside the live site (see `later/README.txt`).
+- Deals, store prices and features are in `public/featured.json`. They are samples until you replace them (`"sample": true`).
+
 ## The GRO Commerce design
 The site follows the supplied design: royal blue and gold, the gold-leaf logo, the Playfair Display headline font
 with Inter text, and the home page sections (hero, features, categories, today's deals, price comparison, direct
@@ -142,22 +153,6 @@ message if the 3D scene does not appear.
 ## Install as an app
 The site has a web app manifest and icons, so on a phone you can use "Add to Home Screen" and Gro opens
 like an app. A store app (Play Store or App Store) would need a separate wrapper project.
-
-## Your own Gro Collection (house brand)
-Items from your own store live in `public/gro-collection.json`, and their photos in `public/gro/`.
-They appear on the home page, on the Gro Collection page, and at the top of matching searches, with
-a Details section (description and specifications) and their own price.
-
-To add or change an item:
-1. Upload square photos (about 1000 x 1000, `.jpg` or `.webp`) into `public/gro/`.
-2. Open `public/gro-collection.json` and copy one item. Change `id` (must be unique), `name`,
-   `category`, `sub`, `price`, `mrp` (the crossed-out price), `images` (for example
-   `["/gro/ring-1.jpg", "/gro/ring-2.jpg"]`), `tags` (extra words people may search), `description`
-   and `details` (any labels you like, such as Material, Weight, Care).
-3. Delete the line `"sample": true` so the "Sample item" label disappears.
-4. Commit to GitHub; Cloudflare redeploys by itself.
-
-The six items provided are placeholders with sample artwork. Replace them with your real products.
 
 ## Look, 3D hero and interactions
 - Look: white page, pink buttons, neon lime and yellow accents (top strip, selected chips, savings badges), and the lowest price keeps its glowing green border. Fonts are Inter for text and Assistant for headings, close to the type used by Nykaa and Myntra (Myntra's own font, Whitney, is paid and not included). To change

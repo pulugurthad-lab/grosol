@@ -1,19 +1,345 @@
 {
   "sample": true,
   "deals": [
-    {"id":"iphone16","name":"Apple iPhone 16 (128 GB)","img":"prod-iphone","rating":4.6,"reviews":"12.3K","price":79900,"mrp":139900,"off":42,"query":"Apple iPhone 16 128GB"},
-    {"id":"dell15","name":"Dell Inspiron 15 Laptop (16 GB, 512 GB SSD)","img":"prod-laptop","rating":4.5,"reviews":"8.9K","price":54990,"mrp":76990,"off":28,"query":"Dell Inspiron 15 laptop 16GB 512GB SSD"},
-    {"id":"sonyxm5","name":"Sony WH-1000XM5 Wireless Headphones","img":"prod-headphones","rating":4.7,"reviews":"19.4K","price":27999,"mrp":48999,"off":42,"query":"Sony WH-1000XM5 headphones"},
-    {"id":"watch6","name":"Samsung Galaxy Watch6 (44 mm, Bluetooth)","img":"prod-watch","rating":4.6,"reviews":"19.8K","price":27999,"mrp":35999,"off":31,"query":"Samsung Galaxy Watch6 44mm"}
+    {
+      "id": "iphone16",
+      "name": "Apple iPhone 16 (128 GB) 5G – Black",
+      "short": "Apple iPhone 16 (128 GB)",
+      "img": "prod-iphone",
+      "rating": 4.6,
+      "reviews": "12.3K",
+      "reviewsFull": "12,430",
+      "price": 79900,
+      "mrp": 139900,
+      "off": 42,
+      "query": "Apple iPhone 16 128GB",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 79900
+        },
+        {
+          "store": "Flipkart",
+          "price": 80999
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 81499
+        },
+        {
+          "store": "Croma",
+          "price": 82000
+        }
+      ],
+      "drop": "Price dropped by ₹2,000 in last 7 days",
+      "features": [
+        "6.1-inch Super Retina XDR display",
+        "A18 chip for fast performance",
+        "48 MP Fusion camera",
+        "All-day battery life"
+      ]
+    },
+    {
+      "id": "dell15",
+      "name": "Dell Inspiron 15 Laptop (16 GB, 512 GB SSD)",
+      "img": "prod-laptop",
+      "rating": 4.5,
+      "reviews": "8.9K",
+      "reviewsFull": "8,912",
+      "price": 54990,
+      "mrp": 76990,
+      "off": 28,
+      "query": "Dell Inspiron 15 laptop 16GB 512GB SSD",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 54990
+        },
+        {
+          "store": "Flipkart",
+          "price": 55490
+        },
+        {
+          "store": "Croma",
+          "price": 56990
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 57499
+        }
+      ],
+      "drop": "Price dropped by ₹1,500 in last 7 days",
+      "features": [
+        "15.6-inch Full HD display",
+        "16 GB RAM and 512 GB SSD",
+        "Latest-generation Intel processor",
+        "Windows 11 Home"
+      ]
+    },
+    {
+      "id": "sonyxm5",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "img": "prod-headphones",
+      "rating": 4.7,
+      "reviews": "19.4K",
+      "reviewsFull": "19,402",
+      "price": 27999,
+      "mrp": 48999,
+      "off": 42,
+      "query": "Sony WH-1000XM5 headphones",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 27999
+        },
+        {
+          "store": "Flipkart",
+          "price": 28490
+        },
+        {
+          "store": "Croma",
+          "price": 28990
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 29490
+        }
+      ],
+      "drop": "",
+      "features": [
+        "Industry-leading noise cancellation",
+        "Up to 30 hours of battery",
+        "Touch controls",
+        "Clear calls with 4 microphones"
+      ]
+    },
+    {
+      "id": "watch6",
+      "name": "Samsung Galaxy Watch6 (44 mm, Bluetooth)",
+      "img": "prod-watch",
+      "rating": 4.6,
+      "reviews": "19.8K",
+      "reviewsFull": "19,811",
+      "price": 27999,
+      "mrp": 35999,
+      "off": 31,
+      "query": "Samsung Galaxy Watch6 44mm",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 27999
+        },
+        {
+          "store": "Flipkart",
+          "price": 28499
+        },
+        {
+          "store": "Croma",
+          "price": 28999
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 29499
+        }
+      ],
+      "drop": "Price dropped by ₹1,000 in last 7 days",
+      "features": [
+        "Sleep, heart rate and body tracking",
+        "Bright AMOLED display",
+        "Water resistant",
+        "Works with Android phones"
+      ]
+    },
+    {
+      "id": "nordce4",
+      "name": "OnePlus Nord CE4 (8 GB, 128 GB)",
+      "img": "prod-iphone",
+      "rating": 4.4,
+      "reviews": "6.2K",
+      "reviewsFull": "6,214",
+      "price": 24999,
+      "mrp": 26999,
+      "off": 7,
+      "query": "OnePlus Nord CE4 8GB 128GB",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 24999
+        },
+        {
+          "store": "Flipkart",
+          "price": 25499
+        },
+        {
+          "store": "Croma",
+          "price": 25999
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 26499
+        }
+      ],
+      "drop": "",
+      "features": [
+        "6.7-inch AMOLED display",
+        "Fast 100 W charging",
+        "50 MP main camera",
+        "Dual SIM 5G"
+      ]
+    },
+    {
+      "id": "hp14",
+      "name": "HP Pavilion 14 Laptop (16 GB, 512 GB SSD)",
+      "img": "prod-laptop",
+      "rating": 4.4,
+      "reviews": "4.1K",
+      "reviewsFull": "4,107",
+      "price": 62990,
+      "mrp": 79990,
+      "off": 21,
+      "query": "HP Pavilion 14 laptop 16GB 512GB",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 62990
+        },
+        {
+          "store": "Flipkart",
+          "price": 63490
+        },
+        {
+          "store": "Croma",
+          "price": 64490
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 64990
+        }
+      ],
+      "drop": "",
+      "features": [
+        "14-inch Full HD display",
+        "16 GB RAM and 512 GB SSD",
+        "Thin and light design",
+        "Windows 11 Home"
+      ]
+    },
+    {
+      "id": "jbl770",
+      "name": "JBL Tune 770NC Wireless Headphones",
+      "img": "prod-headphones",
+      "rating": 4.3,
+      "reviews": "7.7K",
+      "reviewsFull": "7,702",
+      "price": 6999,
+      "mrp": 9999,
+      "off": 30,
+      "query": "JBL Tune 770NC headphones",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 6999
+        },
+        {
+          "store": "Flipkart",
+          "price": 7299
+        },
+        {
+          "store": "Croma",
+          "price": 7499
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 7799
+        }
+      ],
+      "drop": "",
+      "features": [
+        "Adaptive noise cancelling",
+        "Up to 70 hours of playtime",
+        "Foldable design",
+        "Fast charging"
+      ]
+    },
+    {
+      "id": "colorfit4",
+      "name": "Noise ColorFit Pro 4 Smartwatch",
+      "img": "prod-watch",
+      "rating": 4.1,
+      "reviews": "21.5K",
+      "reviewsFull": "21,498",
+      "price": 1799,
+      "mrp": 5999,
+      "off": 70,
+      "query": "Noise ColorFit Pro 4 smartwatch",
+      "stores": [
+        {
+          "store": "Amazon",
+          "price": 1799
+        },
+        {
+          "store": "Flipkart",
+          "price": 1699
+        },
+        {
+          "store": "Croma",
+          "price": 2499
+        },
+        {
+          "store": "Reliance Digital",
+          "price": 2299
+        }
+      ],
+      "drop": "",
+      "features": [
+        "1.85-inch bright display",
+        "Bluetooth calling",
+        "Heart rate and SpO2",
+        "7-day battery"
+      ]
+    }
   ],
   "compare": {
-    "name":"Apple iPhone 16 (128 GB) 5G – Black","img":"prod-iphone","rating":4.6,"reviews":"12,430","query":"Apple iPhone 16 128GB",
-    "stores":[{"store":"Amazon","price":79900},{"store":"Flipkart","price":80999},{"store":"Reliance Digital","price":81499},{"store":"Croma","price":82000}],
-    "drop":"Price dropped by ₹2,000 in last 7 days"
+    "name": "Apple iPhone 16 (128 GB) 5G – Black",
+    "img": "prod-iphone",
+    "rating": 4.6,
+    "reviews": "12,430",
+    "query": "Apple iPhone 16 128GB",
+    "stores": [
+      {
+        "store": "Amazon",
+        "price": 79900
+      },
+      {
+        "store": "Flipkart",
+        "price": 80999
+      },
+      {
+        "store": "Reliance Digital",
+        "price": 81499
+      },
+      {
+        "store": "Croma",
+        "price": 82000
+      }
+    ],
+    "drop": "Price dropped by ₹2,000 in last 7 days"
   },
   "direct": {
-    "id":"gro-noise-pro","name":"GRO Noise Pro Wireless Headphones","img":"prod-noise","rating":4.7,"reviews":"2,348","price":3499,"mrp":5999,"off":42,
-    "features":["Active Noise Cancellation","Up to 50 Hours Playback","Bluetooth 5.3","1 Year Warranty"],
-    "description":"Over-ear wireless headphones with active noise cancellation and up to 50 hours of playback."
+    "id": "gro-noise-pro",
+    "name": "GRO Noise Pro Wireless Headphones",
+    "img": "prod-noise",
+    "rating": 4.7,
+    "reviews": "2,348",
+    "price": 3499,
+    "mrp": 5999,
+    "off": 42,
+    "features": [
+      "Active Noise Cancellation",
+      "Up to 50 Hours Playback",
+      "Bluetooth 5.3",
+      "1 Year Warranty"
+    ],
+    "description": "Over-ear wireless headphones with active noise cancellation and up to 50 hours of playback."
   }
 }
