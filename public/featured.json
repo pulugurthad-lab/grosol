@@ -1,0 +1,19 @@
+{
+  "sample": true,
+  "deals": [
+    {"id":"iphone16","name":"Apple iPhone 16 (128 GB)","img":"prod-iphone","rating":4.6,"reviews":"12.3K","price":79900,"mrp":139900,"off":42,"query":"Apple iPhone 16 128GB"},
+    {"id":"dell15","name":"Dell Inspiron 15 Laptop (16 GB, 512 GB SSD)","img":"prod-laptop","rating":4.5,"reviews":"8.9K","price":54990,"mrp":76990,"off":28,"query":"Dell Inspiron 15 laptop 16GB 512GB SSD"},
+    {"id":"sonyxm5","name":"Sony WH-1000XM5 Wireless Headphones","img":"prod-headphones","rating":4.7,"reviews":"19.4K","price":27999,"mrp":48999,"off":42,"query":"Sony WH-1000XM5 headphones"},
+    {"id":"watch6","name":"Samsung Galaxy Watch6 (44 mm, Bluetooth)","img":"prod-watch","rating":4.6,"reviews":"19.8K","price":27999,"mrp":35999,"off":31,"query":"Samsung Galaxy Watch6 44mm"}
+  ],
+  "compare": {
+    "name":"Apple iPhone 16 (128 GB) 5G – Black","img":"prod-iphone","rating":4.6,"reviews":"12,430","query":"Apple iPhone 16 128GB",
+    "stores":[{"store":"Amazon","price":79900},{"store":"Flipkart","price":80999},{"store":"Reliance Digital","price":81499},{"store":"Croma","price":82000}],
+    "drop":"Price dropped by ₹2,000 in last 7 days"
+  },
+  "direct": {
+    "id":"gro-noise-pro","name":"GRO Noise Pro Wireless Headphones","img":"prod-noise","rating":4.7,"reviews":"2,348","price":3499,"mrp":5999,"off":42,
+    "features":["Active Noise Cancellation","Up to 50 Hours Playback","Bluetooth 5.3","1 Year Warranty"],
+    "description":"Over-ear wireless headphones with active noise cancellation and up to 50 hours of playback."
+  }
+}

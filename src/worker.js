@@ -2,7 +2,9 @@ import { onRequestGet as health } from '../functions/api/health.js';
 import { onRequestGet as search } from '../functions/api/search.js';
 import { onRequestGet as compare } from '../functions/api/compare.js';
 import { onRequestPost as orderPost, onRequestGet as orderGet } from '../functions/api/orders.js';
+import { onRequestGet as details } from '../functions/api/details.js';
 import { onRequestGet as go, clicksReport } from '../functions/api/go.js';
+import * as sellers from '../functions/api/sellers.js';
 import * as auth from '../lib/authRoutes.js';
 import { json } from '../lib/auth.js';
 import { assetlinks } from '../lib/assetlinks.js';
@@ -14,6 +16,10 @@ const routes = {
   'POST /api/orders': orderPost,
   'GET /api/orders': orderGet,
   'GET /api/orders/mine': orderGet,
+  'GET /api/details': details,
+  'POST /api/sellers/apply': sellers.apply,
+  'GET /api/sellers/mine': sellers.mine,
+  'GET /api/sellers': sellers.list,
   'GET /api/go': go,
   'GET /api/clicks': clicksReport,
   'POST /api/auth/signup': c => auth.signup(c.request, c.env),

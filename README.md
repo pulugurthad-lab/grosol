@@ -1,4 +1,4 @@
-# Gro on Cloudflare Pages + GitHub
+# GRO Commerce on Cloudflare + GitHub
 
 Static storefront in `public/`, backend as Cloudflare Cloudflare Workers code (handlers in `functions/api/`, wired up in `src/worker.js`).
 
@@ -57,6 +57,31 @@ curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE.workers.dev/a
 ```
 Or use the D1 database page in the Cloudflare dashboard.
 
+## The GRO Commerce design
+The site follows the supplied design: royal blue and gold, the gold-leaf logo, the Playfair Display headline font
+with Inter text, and the home page sections (hero, features, categories, today's deals, price comparison, direct
+buy, seller dashboard, become a seller, trust bar). On phones it becomes the app layout with a bottom tab bar.
+
+- **`public/featured.json`** controls the home page deals, the Price Comparison panel and the Direct Buy panel.
+  While `"sample": true`, the page shows a "Sample deals" note and the numbers are only examples. Put your real
+  deals in the file and set `"sample": false` to hide the note.
+- **Seller Dashboard** on the home page is a visual preview (marked "Preview"). Real seller tools are not built
+  yet. **Start Selling** opens a real application form; applications are saved and you can read them with
+  `curl -H "Authorization: Bearer YOUR_ADMIN_TOKEN" https://YOUR-SITE/api/sellers`.
+- **Price History, Price Alerts, My Addresses, Payment Methods, Business accounts and global shipping (USD)** show
+  "coming soon" because they are not built yet. **Refer & Earn** shows a code but credits are not tracked yet.
+- Artwork (logo, hero, category icons) is in `public/art/` as SVG and can be replaced.
+- Brand files are in `public/brand/`; the full kit is in `gro-logo-kit.zip`.
+
+## 3D effects
+- **Hero:** the globe, podium, laptop, headphones and bag are separate layers. They float, follow the mouse with
+  different depths, and the globe slowly turns. The layers are `public/art/hero-*.svg`.
+- **Cards:** deals and category tiles tilt toward the pointer with a light sheen, and their pictures pop forward on hover.
+  Tilt stops while the pointer is on a button so buttons never move under the cursor.
+- **Scroll:** sections tilt up into place as they appear.
+- Visitors who turn on "reduce motion" in their device settings get none of the animation. Phones and tablets
+  (no hover) skip the tilt and keep the gentle floating.
+
 ## Earning commission (affiliate links)
 Every price row has a **Buy** button. It opens `/api/go`, which logs the click and sends the shopper to the
 store with your affiliate ID added on the server. Set these in Cloudflare (Settings, Variables and Secrets), then redeploy:
@@ -79,6 +104,16 @@ store with your affiliate ID added on the server. Set these in Cloudflare (Setti
   close your Associates account and cancel unpaid commission.
 - Commission is earned only on purchases made through the **Buy** button. Orders placed with **Add to Gro cart**
   are bought by Gro, which Amazon does not pay commission on.
+
+## Product descriptions and photos
+Search results from the shopping provider carry only a title, price, store, a few small photos and a one-line
+snippet. When a shopper opens a product page, Gro asks the provider for the full record (`/api/details`):
+description, feature list, specifications, more photos, extra stores, and options such as sizes where the
+provider lists them. This costs **one extra search credit per product opened**, then the answer is kept for a
+day. Each user can open about 40 products per 10 minutes. The provider's field names can differ between
+products, so every field is read defensively; if a product has no description in Google's data, the page says
+so and points to the store. For richer Amazon-only data (title, features, all photos, variations) use Amazon's own
+product API once your Associates account is approved.
 
 ## Product pages, sizes and colours
 Tapping a product photo or name opens its page: photo gallery (hover to zoom), size and colour choices, every

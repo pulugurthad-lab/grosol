@@ -2,21 +2,21 @@
 <html lang="en" data-palette="blue" class="authwait">
 <head>
 <meta charset="utf-8">
-<title>Gro – compare 4 stores, buy at the lowest price</title>
-<meta name="claude:search" content="Gro is an online shop for India styled like a premium beauty and electronics store. Search any product and Gro lines up the same item from four stores such as Amazon, Flipkart, Nykaa and Croma, with the lowest price outlined in blinking neon green. Add to cart and check out on Gro with a delivery address. Includes a hero banner, category tiles, filters and a cart. Prices and orders are sample data in this version.">
+<title>GRO Commerce: Shop, Compare, Sell, Grow</title>
+<meta name="claude:search" content="GRO is an online shop for India styled like a premium beauty and electronics store. Search any product and GRO lines up the same item from four stores such as Amazon, Flipkart, Nykaa and Croma, with the lowest price outlined in blinking neon green. Add to cart and check out on GRO with a delivery address. Includes a hero banner, category tiles, filters and a cart. Prices and orders are sample data in this version.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<meta property="og:title" content="Gro: compare prices, buy the cheapest">
+<meta property="og:title" content="GRO Commerce: Shop, Compare, Sell, Grow">
 <meta property="og:description" content="Search any product, see the price at every store, and buy at the lowest price.">
 <meta property="og:image" content="/social-share.png">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#E01E5A">
+<meta name="theme-color" content="#0A2A66">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
 <style>
 :root{
   --pink:#D6176B; --on-pink:#FFFFFF; --pink-soft:#FFF0F6; --green:#39FF14; --on-green:#0A2A00; --save:#0A7A2F;
@@ -26,18 +26,8 @@
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
   color-scheme:light;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --pink:#FF5CA0; --on-pink:#1B0712; --pink-soft:#2A1220; --save:#4CE07A;
-    --bg:#0F141A; --surface:#171E26; --soft:#1B2330; --ink:#F2F5F8; --muted:#9FAAB6; --line:#2B3541;
-    --tile-a:#3A1A2B; --tile-b:#16351A; --focus:#7AA7FF; --danger:#FF7A90; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --pink:#FF5CA0; --on-pink:#1B0712; --pink-soft:#2A1220; --save:#4CE07A;
-  --bg:#0F141A; --surface:#171E26; --soft:#1B2330; --ink:#F2F5F8; --muted:#9FAAB6; --line:#2B3541;
-  --tile-a:#3A1A2B; --tile-b:#16351A; --focus:#7AA7FF; --danger:#FF7A90; color-scheme:dark;
-}
+
+
 
 :root[data-palette="blue"]{--pink:light-dark(#E01E5A,#FF5C8A);--on-pink:light-dark(#FFFFFF,#2A0612);--pink-soft:light-dark(#FFF0F5,#331622);--tile-a:light-dark(#FFEAF1,#3A1F2B);--tile-b:light-dark(#F1FFE6,#1F3318)}
 :root[data-palette="pink"]{--pink:light-dark(#D6176B,#FF5CA0);--on-pink:light-dark(#FFFFFF,#1B0712);--pink-soft:light-dark(#FFF0F6,#2A1220);--tile-a:light-dark(#FFE3EF,#3A1A2B);--tile-b:light-dark(#E6FFE0,#16351A)}
@@ -508,14 +498,313 @@ body.noscroll{overflow:hidden}
 @media (prefers-reduced-motion:no-preference){.fbscene{animation:fbfloat 7s ease-in-out infinite}.fbcard.c1{animation:blink 1.3s ease-in-out infinite}}
 @keyframes fbfloat{0%,100%{translate:0 -4px}50%{translate:0 8px}}
 
+.pabout{margin-top:14px;font-size:13px}.pabout h3{font-family:Assistant,sans-serif;font-size:14px;font-weight:600;margin:0 0 6px}
+.pabout p{color:var(--muted);margin:0 0 8px;line-height:1.6}.pabout ul{margin:0 0 8px;padding-left:18px;color:var(--ink)}.pabout li{margin:2px 0}
+.hls{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.hls span{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
+/* ================= GRO Commerce design: royal blue + gold ================= */
+:root{color-scheme:light}
+:root,:root[data-palette="blue"]{--bg:#F3F6FC;--surface:#fff;--soft:#F3F6FC;--ink:#0B1F4D;--muted:#5B6B8C;--line:#E3E9F5;
+ --pink:#1646A6;--on-pink:#fff;--pink-soft:#EAF0FD;--accent:#F5B83D;--tile-a:#EAF0FD;--tile-b:#FFF6DD;--focus:#1F5FD0;
+ --navy:#0A2A66;--navy2:#061B4D;--gold:#F5B83D;--cream:#FFF9EC;--cream2:#FBF1D8;--save:#0A7A2F;--danger:#B00020}
+body{background:#0A2A66;background-image:radial-gradient(1100px 520px at 85% -8%,#2C69DA 0,transparent 62%),radial-gradient(900px 520px at -5% 35%,#1B4FB8 0,transparent 62%),linear-gradient(180deg,#0A2A66,#0E3A8F 50%,#0A2A66);background-attachment:fixed;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{background:#0A2A66}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif}
+.btn,.search button{background:linear-gradient(180deg,#FFD97A,#F2AE22);color:#0A2A66;border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 6px 14px rgba(150,95,0,.28);font-weight:600}
+.btn:hover,.search button:hover{filter:brightness(1.04)}
+.btn.line{background:#fff;color:#0A2A66;border:1.5px solid #E9C770;box-shadow:inset 0 1px 0 #fff}
+.heart[aria-pressed="true"]{color:#E0455B}
+.avatar{background:linear-gradient(180deg,#FFD97A,#E0A020);color:#0A2A66}
+
+/* top strip */
+.strip{background:#061B4D;color:#C9D6F3;font-size:12px;font-weight:500}
+.strip .wrap{justify-content:center;padding-top:5px;padding-bottom:5px}
+
+/* header */
+header.top.gh{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:linear-gradient(180deg,#0A2A66,#0B3074);border:0;box-shadow:0 10px 26px rgba(3,14,45,.4);backdrop-filter:none;-webkit-backdrop-filter:none;padding-bottom:12px}
+.gh .wrap{max-width:1500px}
+.gh-row{display:flex;align-items:center;gap:18px;padding:10px 12px 8px}
+.gh-brand{background:none;border:0;padding:0;display:block;flex:none}.gh-brand img{height:58px;width:auto;display:block}
+.gh-div{width:1px;height:44px;background:rgba(255,255,255,.35);flex:none}
+.gh-tag{color:#fff;line-height:1.3;min-width:0}.gh-tag b{display:block;font-size:19px;font-weight:600}.gh-tag i{font-style:normal;color:#F5B83D;margin:0 5px}.gh-tag span{font-size:14px;opacity:.92}
+.gh-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+.gh-sel{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:5px 12px;color:#0A2A66;font-weight:600;font-size:13px;box-shadow:0 4px 12px rgba(3,14,45,.25)}
+.gh-sel svg{width:18px;height:18px;flex:none}
+.gh-sel select{border:0;background:transparent;font:inherit;color:inherit;outline:none;max-width:132px;cursor:pointer}
+.gicon{position:relative;background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;cursor:pointer}
+.gicon svg{width:30px;height:30px}.gicon:hover{background:rgba(255,255,255,.12)}
+.gicon .n{position:absolute;top:0;right:-2px;background:#F5B83D;color:#0A2A66;border-radius:999px;min-width:19px;height:19px;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 4px;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.gicon.bump{animation:bump .55s}
+.gavatar{width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:linear-gradient(180deg,#FFD97A,#E0A020);color:#0A2A66;font-weight:700;font-size:18px;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(3,14,45,.35)}
+.gavatar[hidden],.gicon[hidden]{display:none}
+.gh-navbar{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:6px 8px 6px 8px;box-shadow:0 8px 20px rgba(3,14,45,.28);margin:0 12px}
+.gh-nav{display:flex;align-items:center;gap:2px}
+.gh-nav>button,.gh-dd>button{border:0;background:none;padding:9px 16px;border-radius:10px;font:600 14px Inter,sans-serif;color:#0A2A66;display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
+.gh-nav>button:hover,.gh-dd>button:hover{background:#EEF3FC}
+.gh-nav button[aria-current="true"]{background:linear-gradient(180deg,#FFDB82,#F5B83D);box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.gh-nav svg{width:18px;height:18px}
+.gh-dd{position:relative}
+.gh-menu{display:none;position:absolute;left:0;top:100%;min-width:220px;background:#fff;border-radius:12px;padding:6px;box-shadow:0 18px 40px rgba(3,14,45,.35);z-index:70}
+.gh-dd:hover .gh-menu,.gh-dd:focus-within .gh-menu{display:block}
+.gh-menu button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-radius:8px;font:500 13.5px Inter,sans-serif;color:#0A2A66;cursor:pointer}
+.gh-menu button:hover{background:#EEF3FC}
+.gh-search{margin-left:auto;flex:0 1 620px;position:relative;min-width:0}
+.gh-search form{display:flex}
+.gh-search input{flex:1;min-width:0;border:1.5px solid #D5DEF2;border-right:0;border-radius:12px 0 0 12px;padding:11px 16px;font-size:14px;background:#fff;color:#0A2A66;box-shadow:none}
+.gh-search input::placeholder{color:#6B7BA0}
+.gh-search input:focus{border-color:#F5B83D;outline:none;background:#fff}
+.gh-search button{border:0;border-radius:0 12px 12px 0;width:60px;background:linear-gradient(180deg,#FFD97A,#E7A91F);color:#0A2A66;display:grid;place-items:center;padding:0;cursor:pointer}
+.gh-search button svg{width:22px;height:22px}
+.sugg{border-radius:12px}
+
+/* page area */
+main#main.wrap{max-width:1500px;padding:0 12px}
+body[data-view="home"] #main{background:none;box-shadow:none;padding:0 12px}
+body:not([data-view="home"]) #main{background:#F6F8FD;border-radius:18px;padding:16px 18px 28px;margin-top:14px;box-shadow:0 14px 34px rgba(3,14,45,.35)}
+.gh-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:14px;align-items:start;margin-top:14px}
+.gh-left{display:flex;flex-direction:column;gap:14px;min-width:0}
+.gh-rgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0;align-items:start}
+.gh-card{background:linear-gradient(180deg,#FFFDF7,#FBF3DF);border:1px solid rgba(233,199,112,.55);border-radius:18px;box-shadow:0 12px 28px rgba(3,14,45,.3),inset 0 1px 0 #fff;padding:16px;min-width:0;color:#0B1F4D}
+.gh-card h2,.gh-h{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:700;margin:0;color:#0B1F4D;letter-spacing:-.01em}
+.gh-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.gh-head .grow{flex:1}.gh-head a,.gh-head button.gh-link{font:600 13px Inter,sans-serif;color:#1646A6;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.gh-ico{width:26px;height:26px;color:#E0A020;flex:none}
+
+/* hero */
+.gh-hero{position:relative;border-radius:18px;overflow:hidden;min-height:310px;color:#fff;background:#0A2A66;box-shadow:0 14px 32px rgba(3,14,45,.4);isolation:isolate}
+.gh-hero>img{position:absolute;right:0;top:0;height:100%;width:auto;z-index:-2}
+.gh-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071F55 0,#0A2A66 38%,rgba(10,42,102,.55) 56%,rgba(10,42,102,0) 74%)}
+.gh-hcopy{padding:34px 0 62px 36px;max-width:56%;position:relative}
+.gh-hcopy h1{font-size:46px;line-height:1.08;font-weight:600;margin:0 0 16px;color:#fff;letter-spacing:-.01em}
+.gh-hcopy h1 em{font-style:normal;font-weight:700;background:linear-gradient(180deg,#FFE9A3,#F5B83D 70%,#D99A1E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gh-hcopy p{font-size:16px;line-height:1.5;margin:0 0 20px;color:#E8EEFB;max-width:34ch}
+.gh-cta{display:flex;gap:12px;flex-wrap:wrap}
+.gbtn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:13px 22px;font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.gbtn.gold{background:linear-gradient(180deg,#FFD97A,#F2AE22);color:#0A2A66;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 8px 18px rgba(150,95,0,.4)}
+.gbtn.ghost{background:rgba(255,255,255,.04);color:#fff;border:1.5px solid #F5B83D}
+.gbtn.sm{padding:8px 14px;font-size:12.5px;border-radius:9px}
+.gbtn.outline{background:#fff;color:#0A2A66;border:1.5px solid #E5BE63}
+.gbtn svg{width:18px;height:18px}
+.gbtn:active{transform:translateY(1px)}
+.gh-dots{position:absolute;left:36px;bottom:16px;display:flex;gap:7px}
+.gh-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer}
+.gh-dots button[aria-current="true"]{background:#F5B83D;width:22px;border-radius:6px}
+
+/* feature strip */
+.gh-strip{display:grid;grid-template-columns:repeat(5,1fr);padding:12px 6px}
+.gh-strip>div{display:flex;align-items:center;gap:9px;padding:0 10px;border-left:1px solid rgba(214,180,100,.5);min-width:0}
+.gh-strip>div:first-child{border-left:0}
+.gh-strip svg{width:30px;height:30px;color:#D9951A;flex:none}
+.gh-strip b{display:block;font-size:12.5px;font-weight:600;line-height:1.2;color:#0B1F4D}.gh-strip span{display:block;font-size:11px;color:#5B6B8C;line-height:1.25}
+
+/* categories */
+.gh-cats{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}
+.gh-cat{background:#fff;border:1px solid #EFE2BC;border-radius:14px;padding:8px 2px 8px;text-align:center;cursor:pointer;box-shadow:0 4px 10px rgba(120,90,10,.12);transition:transform .15s,box-shadow .15s;font:600 11px/1.25 Inter,sans-serif;color:#0B1F4D;display:flex;flex-direction:column;align-items:center;gap:4px}
+.gh-cat:hover{transform:translateY(-3px);box-shadow:0 12px 20px rgba(120,90,10,.22)}
+.gh-cat img{width:52px;height:52px;object-fit:contain}
+.gh-pill{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #E5BE63;background:#FFF3D1;color:#0B1F4D;font:600 12.5px Inter,sans-serif;border-radius:999px;padding:6px 14px}
+.gh-pill svg{width:16px;height:16px;color:#D9951A}
+
+/* deals */
+.gh-deals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gh-deal{background:#fff;border:1px solid #EFE2BC;border-radius:14px;padding:10px;position:relative;display:flex;flex-direction:column;gap:5px;box-shadow:0 6px 14px rgba(120,90,10,.12);min-width:0}
+.gh-deal .off{position:absolute;top:10px;left:10px;background:#F5B83D;color:#0A2A66;font:700 11px Inter,sans-serif;border-radius:7px;padding:3px 8px}
+.gh-deal .hrt{position:absolute;top:8px;right:8px;background:none;border:0;color:#0A2A66;opacity:.55;cursor:pointer}
+.gh-deal .hrt svg{width:22px;height:22px}.gh-deal .hrt[aria-pressed="true"]{color:#E0455B;opacity:1}
+.gh-deal .pim{height:92px;display:grid;place-items:center}.gh-deal .pim img{max-height:88px;max-width:100%}
+.gh-deal h3{font:600 13px/1.3 Inter,sans-serif;margin:2px 0;min-height:34px;color:#0B1F4D}
+.gh-rate{display:flex;align-items:center;gap:4px;font-size:12px;color:#5B6B8C}.gh-rate b{color:#0B1F4D;font-weight:600}.gh-rate svg{width:14px;height:14px;color:#F5B83D}
+.gh-price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}.gh-price b{font:700 17px Inter,sans-serif;color:#0B1F4D}.gh-price s{font-size:12px;color:#8E9AB6}
+.gh-deal .acts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto}
+.gh-deal .acts .gbtn{padding:7px 4px;font-size:10.5px;justify-content:center;border-radius:8px}
+.gh-note{font-size:11.5px;color:#7A6A3A;background:#FFF3D1;border-radius:8px;padding:5px 10px;margin:-4px 0 10px}
+
+/* price comparison panel */
+.gh-pc-prod{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.gh-pc-prod img{width:54px;height:62px;object-fit:contain}
+.gh-pc-prod b{display:block;font:600 13.5px/1.3 Inter,sans-serif;color:#0B1F4D}
+.gh-pc-row{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:8px;padding:7px 0;border-top:1px solid rgba(214,180,100,.4)}
+.gh-pc-row:first-of-type{border-top:0}
+.gh-pc-row .pr b{font:700 14.5px Inter,sans-serif;display:block;color:#0B1F4D}.gh-pc-row .pr small{font-size:10.5px;color:#0A7A2F;display:block}
+.sm{font-weight:700;font-size:15px;line-height:1;letter-spacing:-.02em}
+.sm-amazon{color:#111}.sm-amazon i{font-style:normal;color:#111}.sm-amazon::after{content:"";display:block;width:36px;height:3px;border-bottom:2px solid #F59E0B;border-radius:0 0 12px 12px;margin-top:2px}
+.sm-fk{color:#1B55D8;font-style:italic;font-weight:800}.sm-rd{color:#E4262C;font-weight:600;letter-spacing:-.04em}.sm-rd b{color:#E4262C;font-weight:600;font-size:13px}.sm-cr{color:#0B1F4D;font:500 20px "Playfair Display",serif}
+.gh-best{display:inline-block;background:#FFE9A8;color:#0A2A66;font:700 9.5px Inter,sans-serif;border-radius:5px;padding:2px 6px;margin-top:3px;width:max-content}
+.gh-drop{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#FFF3D1;border-radius:10px;padding:9px 12px;margin-top:8px;font-size:11.5px;color:#0B1F4D}
+.gh-drop svg{width:22px;height:22px;color:#D9951A;flex:none}.gh-drop button{background:none;border:0;color:#1646A6;font:600 11.5px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+
+/* direct buy panel */
+.gh-db{text-align:left}
+.gh-db .top{display:flex;gap:10px}.gh-db .top img{width:104px;height:104px;object-fit:contain;flex:none}
+.gh-db h3{font:700 15px/1.25 Inter,sans-serif;margin:2px 0 4px;color:#0B1F4D}
+.gh-db .big{font:700 24px Inter,sans-serif;color:#0B1F4D}.gh-db .big s{font-size:13px;color:#8E9AB6;font-weight:500;margin-left:6px}
+.gh-off{display:inline-block;background:#FFD97A;color:#0A2A66;font:700 13px Inter,sans-serif;border-radius:9px;padding:4px 12px;margin:6px 0}
+.gh-ul{list-style:none;margin:6px 0 10px;padding:0}.gh-ul li{display:flex;gap:8px;align-items:center;font-size:12px;margin:5px 0;color:#0B1F4D}
+.gh-ul svg{width:16px;height:16px;color:#D9951A;flex:none}
+.gh-qty{display:inline-flex;align-items:center;border:1.5px solid #E5BE63;border-radius:9px;background:#fff;overflow:hidden;margin-bottom:8px}
+.gh-qty button{border:0;background:none;width:34px;height:30px;font-size:17px;cursor:pointer;color:#0A2A66}.gh-qty span{min-width:30px;text-align:center;font-weight:600;font-size:13px}
+.gh-db .btns{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}.gh-db .btns .gbtn{justify-content:center;padding:11px 8px;font-size:13px}
+
+/* seller dashboard preview */
+.gh-sd{display:grid;grid-template-columns:140px 1fr;gap:12px}
+.gh-sd-menu{display:flex;flex-direction:column;gap:2px;font-size:12px}
+.gh-sd-menu span{display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;color:#0B1F4D}
+.gh-sd-menu span.on{background:#0A2A66;color:#fff;font-weight:600}
+.gh-sd-menu svg{width:15px;height:15px;flex:none}
+.gh-sd h3{font:700 16px Inter,sans-serif;margin:0 0 8px}
+.gh-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.gh-stat{background:#fff;border:1px solid #EFE2BC;border-radius:10px;padding:8px;display:flex;gap:8px;align-items:center}
+.gh-stat svg{width:26px;height:26px;color:#E0A020;flex:none}.gh-stat b{display:block;font:700 13.5px Inter,sans-serif}.gh-stat small{font-size:10px;color:#5B6B8C}.gh-stat em{font-style:normal;color:#0A7A2F;font-size:10px}
+.gh-sd2{display:grid;grid-template-columns:1.5fr 1fr;gap:10px}
+.gh-box{background:#fff;border:1px solid #EFE2BC;border-radius:10px;padding:9px}.gh-box h4{margin:0 0 6px;font:600 12.5px Inter,sans-serif;display:flex;justify-content:space-between}
+.gh-box h4 span{font-weight:500;font-size:10.5px;border:1px solid #E5BE63;border-radius:6px;padding:1px 6px}
+.gh-ord{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;font-size:11px;padding:5px 0;border-top:1px solid #F1E7C8}.gh-ord:first-of-type{border-top:0}
+.gh-tagst{border-radius:6px;padding:2px 7px;font-size:10px;font-weight:600}.gh-tagst.s{background:#DDF5D9;color:#1B6B25}.gh-tagst.p{background:#FFE9A8;color:#7A5200}.gh-tagst.d{background:#DDF5D9;color:#1B6B25}
+.gh-prev{font:600 10.5px Inter,sans-serif;background:#0A2A66;color:#fff;border-radius:999px;padding:3px 10px}
+
+/* become a seller */
+.gh-sell{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(100deg,#FFF8E4 0,#FBE9B8 55%,#F0C65C 100%);border:1px solid #E7C26A;min-height:176px;box-shadow:0 12px 28px rgba(3,14,45,.3);padding:22px 26px;display:flex;align-items:center}
+.gh-sell h2{font-size:30px;margin:0 0 6px}.gh-sell p{margin:0 0 14px;font-size:14px;max-width:30ch;color:#0B1F4D}
+.gh-sell img{position:absolute;right:10px;bottom:0;height:92%;width:auto}
+.gh-sell .gbtn{background:linear-gradient(180deg,#FFD97A,#F2AE22);box-shadow:0 8px 16px rgba(150,95,0,.4)}
+
+/* bottom trust bar */
+.gh-trust{display:none;background:linear-gradient(180deg,#0A2A66,#061B4D);margin-top:22px;border-top:1px solid rgba(255,255,255,.12)}
+body[data-view="home"] .gh-trust{display:block}
+.gh-trust .wrap{display:grid;grid-template-columns:repeat(6,1fr);max-width:1500px;padding:18px 12px}
+.gh-trust .it{display:flex;gap:12px;align-items:center;padding:0 14px;border-left:1px solid rgba(255,255,255,.22);color:#fff}.gh-trust .it:first-child{border-left:0}
+.gh-trust svg{width:36px;height:36px;color:#F5B83D;flex:none}.gh-trust b{display:block;font:600 14.5px Inter,sans-serif}.gh-trust span{font-size:12.5px;color:#C9D6F3}
+
+/* legal footer on navy */
+.sitefoot{background:#061B4D;border-top:1px solid rgba(255,255,255,.12);color:#A9B8DA}
+.sitefoot b{color:#fff}.sitefoot a{color:#A9B8DA}.sitefoot a:hover{color:#F5B83D}
+.fbase{border-top-color:rgba(255,255,255,.14)}
+
+/* mobile tab bar */
+.gh-tabs{display:none}
+@media(max-width:1180px){
+  .gh-tag,.gh-div{display:none}
+  .gh-nav>button,.gh-dd>button{padding:9px 10px}
+  .gh-grid{grid-template-columns:1fr}
+  .gh-cats{grid-template-columns:repeat(9,minmax(86px,1fr));overflow-x:auto}
+}
+@media(max-width:900px){
+  .gh-sel,.gh-nav{display:none}
+  .gh-brand img{height:44px}
+  .gh-row{padding:8px 12px 6px}.gh-right{gap:4px}
+  .gh-navbar{background:none;box-shadow:none;padding:0}
+  .gh-search{flex:1 1 100%}
+  .gh-search input{border-color:transparent}
+  #openSaved{display:none}
+  .gh-hero{min-height:240px}.gh-hcopy{max-width:100%;padding:22px 0 56px 20px}.gh-hcopy h1{font-size:30px}.gh-hcopy p{font-size:13px;max-width:26ch}
+  .gh-hero>img{opacity:.55;right:-90px}.gh-hero::before{background:linear-gradient(90deg,#071F55 0,rgba(10,42,102,.8) 45%,rgba(10,42,102,.15) 100%)}
+  .gbtn{padding:11px 16px;font-size:13.5px}.gh-dots{left:20px}
+  .gh-strip{grid-template-columns:repeat(4,1fr);padding:10px 2px}.gh-strip>div:nth-child(5){display:none}.gh-strip>div{flex-direction:column;text-align:center;gap:4px;padding:0 4px}.gh-strip svg{width:28px;height:28px}.gh-strip span{display:none}
+  .gh-cats{grid-template-columns:repeat(9,92px)}
+  .gh-deals{grid-template-columns:repeat(4,168px);overflow-x:auto;padding-bottom:6px}
+  .gh-rgrid{grid-template-columns:1fr}
+  .gh-sd-card{display:none}
+  .gh-sell{min-height:150px}.gh-sell h2{font-size:24px}
+  .gh-trust .wrap{grid-template-columns:1fr 1fr;gap:14px 0}.gh-trust .it:nth-child(odd){border-left:0}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+  .gh-tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:90;background:linear-gradient(180deg,#0A2A66,#061B4D);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -8px 24px rgba(3,14,45,.45)}
+  .gh-tabs button{background:none;border:0;color:#B9C8EA;font:500 10.5px Inter,sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;cursor:pointer}
+  .gh-tabs svg{width:22px;height:22px}.gh-tabs button[aria-current="true"]{color:#F5B83D;font-weight:600}
+  body.locked .gh-tabs{display:none}
+  .totop{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+  body:not([data-view="home"]) #main{padding:12px 12px 24px;border-radius:14px}
+}
+
+/* sheets and product page in the new colours */
+.sheet{background:#F6F8FD;color:#0B1F4D}.sheet h2,.pdpcard h1{font-family:"Playfair Display",Georgia,serif}
+.x{background:#fff;border:1px solid #E3E9F5}
+.pdpcard{background:#fff}
+.pmain{background:#FFF9EC}
+.prow.best,.srow.best{border-color:#39FF14}
+.acctlist{display:flex;flex-direction:column;background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(3,14,45,.1);overflow:hidden;margin:12px 0}
+.acctlist button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-top:1px solid #EEF1F8;background:#fff;padding:13px 14px;font:500 14px Inter,sans-serif;color:#0B1F4D;cursor:pointer}
+.acctlist button:first-child{border-top:0}
+.acctlist button svg{width:22px;height:22px;color:#1646A6;flex:none}.acctlist button .go{margin-left:auto;color:#8E9AB6;width:16px;height:16px}
+.acctlist button.hl{background:#FFF3D1}.acctlist button.hl svg{color:#D9951A}
+.refer{display:flex;gap:12px;align-items:center;background:linear-gradient(180deg,#FFE9A8,#F7CE63);border-radius:14px;padding:12px 14px;margin:6px 0 14px;cursor:pointer;border:0;width:100%;text-align:left;color:#0A2A66}
+.refer svg{width:34px;height:34px;flex:none}.refer b{display:block;font-size:14px}.refer span{font-size:12px}
+.acct{background:linear-gradient(180deg,#0A2A66,#0E3A8F);color:#fff;border-radius:14px;padding:14px;margin:0 0 4px}.acct .fine{color:#C9D6F3}
+.verified{color:#F5B83D;font-size:12px;font-weight:600}
+.backrow{display:flex;align-items:center;gap:8px;margin-bottom:10px}.backrow button{border:0;background:#fff;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:18px}
+.soon{text-align:center;padding:24px 8px;color:#5B6B8C}.soon img{width:70px;margin-bottom:8px}
+.sellform .field{margin-bottom:10px}.sellform select{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font:14px Inter,sans-serif}
+.sellform textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font:14px Inter,sans-serif;min-height:70px}
+
+/* login screen */
+.auth{background:radial-gradient(700px 420px at 50% 0,#2C69DA 0,transparent 65%),linear-gradient(180deg,#0A2A66,#061B4D)}
+.auth::after{content:"";position:fixed;inset:auto 0 0 0;height:42vh;background:url(/art/hero.svg) center bottom/cover no-repeat;opacity:.22;pointer-events:none}
+.authcard{position:relative;z-index:1}
+.authbrand{display:block;margin:0 auto 12px;height:62px}
+.authtag{text-align:center;color:#5B6B8C;font-size:12.5px;margin:0 0 12px;line-height:1.4}.authtag b{color:#0A2A66;font-weight:600}
+.authcard .authlogo{display:none}
+.authtabs button[aria-selected="true"]{color:#0A2A66}
+
+body.locked .gh-trust,body.locked .gh-tabs{display:none!important}
+html.authwait .gh-trust,html.authwait .gh-tabs{visibility:hidden}
+
+
+/* ---- design fixes after browser check ---- */
+.gh-right>*{order:0!important}
+.gh-hero>img{right:-46px;width:auto;height:100%}
+.gh-hero::before{background:linear-gradient(90deg,#071F55 0,#0A2A66 36%,rgba(10,42,102,.0) 50%)}
+.gh-hcopy{max-width:62%}
+.gh-hcopy h1{font-size:clamp(34px,3vw,46px);white-space:nowrap}
+.gh-hcopy p{max-width:31ch}
+.gh-rgrid{align-items:stretch}
+.gh-deal .acts{grid-template-columns:1fr 1.08fr;gap:5px}
+.gh-deal .acts .gbtn{padding:7px 3px;font-size:9.5px;gap:3px;letter-spacing:-.01em}
+.gh-deal .acts .gbtn svg{width:11px;height:11px}
+.gh-deal .pim img{height:86px;width:auto}
+@media(max-width:900px){.gh-hcopy h1{white-space:normal}.gh-hero>img{width:80%;opacity:.6}.gh-hcopy{max-width:100%}}
+.sitefoot .wrap{max-width:1500px}
+@media(max-width:900px){.gh-card h2,.gh-h{font-size:18px}.gh-head{flex-wrap:wrap;gap:6px}.gh-pc-row{grid-template-columns:84px 1fr auto}.gh-db .top img{width:84px;height:84px}.gh-sell img{opacity:.9;height:80%}}
+@media(max-width:900px){.gh-deals{grid-template-columns:repeat(4,188px)}.gh-deal .acts .gbtn{font-size:9.5px}}
+
+/* ================= 3D effects ================= */
+.gh-hero{perspective:1200px}
+.gh-scene{position:absolute;right:-46px;top:0;height:100%;aspect-ratio:620/330;z-index:-2;perspective:1000px;--mx:0;--my:0}
+.gh-scene-in{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(calc(var(--mx)*-7deg)) rotateX(calc(var(--my)*5deg));transition:transform .3s ease-out}
+.gh-scene .l{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:transform .3s ease-out;will-change:transform}
+.gh-scene .bg{transform:translate3d(calc(var(--mx)*-10px),calc(var(--my)*-6px),-70px) scale(1.14)}
+.gh-scene .pod{transform:translate3d(calc(var(--mx)*6px),calc(var(--my)*4px),0)}
+.gh-scene .lap{transform:translate3d(calc(var(--mx)*16px),calc(var(--my)*10px),40px)}
+.gh-scene .hp{transform:translate3d(calc(14px + var(--mx)*14px),calc(var(--my)*12px),75px) rotateY(calc(var(--mx)*12deg))}
+.gh-scene .bag{transform:translate3d(calc(-10px + var(--mx)*18px),calc(var(--my)*14px),100px) rotateY(calc(var(--mx)*-12deg))}
+.gh-scene .lap,.gh-scene .hp,.gh-scene .bag{filter:drop-shadow(0 18px 14px rgba(2,10,40,.35))}
+.gh-deal,.gh-cat,.gh-card,.gh-sell{transform-style:preserve-3d;transition:transform .18s ease-out,box-shadow .2s}
+.gh-deal:hover,.gh-cat:hover{box-shadow:0 22px 34px rgba(3,14,45,.32)}
+.gh-deal::after,.gh-cat::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),transparent 55%);transition:opacity .2s}
+.gh-deal:hover::after,.gh-cat:hover::after{opacity:1}
+.gh-cat{position:relative}
+.gh-deal .pim,.gh-cat img{transition:transform .25s ease-out}
+.gh-deal:hover .pim{transform:translateZ(46px) scale(1.08)}
+.gh-cat:hover img{transform:translateZ(36px) scale(1.14) rotate(-4deg)}
+.gh-deal .off{transform:translateZ(22px)}
+.gh-db .top img,.gh-pc-prod img,.gh-sell img{filter:drop-shadow(0 10px 8px rgba(3,14,45,.25))}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -8px}}
+  .gh-scene .lap{animation:floaty 6.5s ease-in-out infinite}
+  .gh-scene .hp{animation:floaty 5.2s ease-in-out -1.4s infinite}
+  .gh-scene .bag{animation:floaty 7.4s ease-in-out -3s infinite}
+  .gh-deal .pim img{animation:floaty 5.5s ease-in-out infinite}
+  .gh-deal:nth-child(2) .pim img{animation-delay:-1.3s}.gh-deal:nth-child(3) .pim img{animation-delay:-2.6s}.gh-deal:nth-child(4) .pim img{animation-delay:-3.9s}
+  .gh-db .top img{animation:floaty 6s ease-in-out infinite}.gh-pc-prod img{animation:floaty 6s ease-in-out -2s infinite}.gh-sell img{animation:floaty 7s ease-in-out infinite}
+  .gh-grid .reveal{opacity:0;translate:none;transform:perspective(1200px) rotateX(10deg) translateY(36px) scale(.98);transform-origin:50% 100%;transition:opacity .7s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+  .gh-grid .reveal.in{opacity:1;transform:none;transition:opacity .3s,transform .18s ease-out,box-shadow .2s}
+}
+@media(max-width:900px){.gh-scene{right:-90px;opacity:.6}.gh-scene .hp{--mx:0}}
 </style>
 </head>
 <body>
 
 <div class="auth" id="auth" role="dialog" aria-modal="true" aria-labelledby="authTitle" hidden>
   <div class="authcard">
-    <div class="authlogo"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="20" height="20"><path d="M3 6h4.2l2.9 13.2h13.1L26 10H8.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="25.2" r="2.3" fill="#fff"/><circle cx="22.4" cy="25.2" r="2.3" fill="#fff"/></svg></span>Gro</div>
-    <h2 id="authTitle">Log in to Gro</h2>
+    <img class="authbrand" src="/brand/svg/gro-logo.svg" alt="GRO Commerce" width="190" height="54"><p class="authtag"><b>Shop • Compare • Sell • Grow</b><br>India &amp; Global Marketplace</p>
+    <h2 id="authTitle">Log in to GRO Commerce</h2>
     <p class="authsub" id="authSub">Welcome back. Log in to continue.</p>
     <div class="authtabs" role="tablist" aria-label="Log in or sign up">
       <button type="button" role="tab" id="tabLogin" aria-selected="true" data-authtab="login">Log in</button>
@@ -529,49 +818,69 @@ body.noscroll{overflow:hidden}
       <p class="autherr" id="authErr" role="alert"></p>
       <button class="btn block" type="submit" id="authBtn">Log in</button>
     </form>
-    <p class="authnote">By continuing you agree to our <a href="/terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Your password is stored scrambled (hashed), so nobody at Gro can read it.</p>
+    <p class="authnote">By continuing you agree to our <a href="/terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Your password is stored scrambled (hashed), so nobody at GRO can read it.</p>
   </div>
 </div>
 
-<div class="strip"><div class="wrap">
-  <span>Free delivery over ₹999 · ₹300 welcome cashback on your first order</span>
-  <span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><label>Deliver to <select id="country" aria-label="Country"></select></label></span>
-</div></div>
+<div class="strip"><div class="wrap"><span>Free delivery over ₹999 · Shop, compare and sell across India and the globe</span></div></div>
 
-<header class="top">
-  <div class="wrap hrow">
-    <button class="logo" data-nav="home" aria-label="Gro home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="24" height="24"><path d="M3 6h4.2l2.9 13.2h13.1L26 10H8.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="25.2" r="2.3" fill="#fff"/><circle cx="22.4" cy="25.2" r="2.3" fill="#fff"/></svg></span><span class="word">Gro</span></button>
-    <div class="search">
+<header class="top gh">
+  <div class="wrap gh-row">
+    <button class="gh-brand" data-nav="home" aria-label="GRO Commerce home"><img src="/art/logo-on-dark.svg" alt="GRO Commerce" width="210" height="58"></button>
+    <span class="gh-div" aria-hidden="true"></span>
+    <div class="gh-tag"><b>Shop <i>•</i> Compare <i>•</i> Sell <i>•</i> Grow</b><span>India &amp; Global Marketplace</span></div>
+    <div class="gh-right">
+      <label class="gh-sel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="country" aria-label="Region and currency"></select></label>
+      <label class="gh-sel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="shipto" aria-label="Ship to"><option>Global (USD)</option><option>United States</option><option>United Kingdom</option><option>UAE</option></select></label>
+      <button class="gicon" id="openSaved" aria-haspopup="dialog" aria-label="Saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg><span class="n" id="savedN">0</span></button>
+      <button class="gicon" id="openCart" aria-haspopup="dialog" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.7 12.4h10.6L21 7H6"/><circle cx="9.5" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg><span class="n" id="cartN">0</span></button>
+      <button class="gavatar" id="openAccount" hidden aria-haspopup="dialog" aria-label="My account"><span id="acctName"></span></button>
+    </div>
+  </div>
+  <div class="gh-navbar">
+    <nav class="gh-nav" aria-label="Main">
+      <button data-nav="home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Home</button>
+      <div class="gh-dd"><button type="button" aria-haspopup="true">Shop <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:13px;height:13px"><path d="M6 9l6 6 6-6"/></svg></button><div class="gh-menu" id="shopMenu"></div></div>
+      <button data-nav="compare">Compare Prices</button>
+      <button data-nav="sell">Sell on GRO</button>
+      <button data-nav="deals">Deals</button>
+      <div class="gh-dd"><button type="button" aria-haspopup="true">For Business <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:13px;height:13px"><path d="M6 9l6 6 6-6"/></svg></button><div class="gh-menu"><button data-nav="sell">Sell on GRO</button><button data-gtoast="Business accounts are coming soon">Business accounts (soon)</button></div></div>
+    </nav>
+    <div class="search gh-search">
       <form id="sform" role="search" autocomplete="off">
-        <input id="q" type="search" placeholder="Search for fashion, beauty, gadgets, groceries and more" aria-label="Search products" aria-controls="sugg">
-        <button type="submit">Search</button>
+        <input id="q" type="search" placeholder="Search for products, brands or categories..." aria-label="Search products" aria-controls="sugg">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       </form>
       <div class="sugg" id="sugg" role="listbox"></div>
     </div>
-    <button class="cartbtn" id="openAccount" hidden aria-haspopup="dialog" aria-label="My account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg><span id="acctName"></span></button>
-    <button class="cartbtn" id="openSaved" aria-haspopup="dialog" aria-label="Saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg>Saved <span class="n" id="savedN">0</span></button>
-    <button class="cartbtn" id="openCart" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.7 12.4h10.6L21 7H6"/><circle cx="9.5" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>Cart <span class="n" id="cartN">0</span></button>
   </div>
-  <nav class="cats" aria-label="Categories"><div class="wrap" id="navcats"></div></nav>
 </header>
 
 <main class="wrap" id="main"></main>
 
+<section class="gh-trust" aria-label="Why GRO"><div class="wrap">
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h5l4 4v3h-9"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><div><b>Unified Commerce</b><span>Compare + Buy + Sell</span></div></div>
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div><b>Global Shipping</b><span>Shop across borders</span></div></div>
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg><div><b>Safe &amp; Secure</b><span>Trusted payments</span></div></div>
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h5l4 4v3h-9"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><div><b>Reliable Delivery</b><span>Domestic &amp; International</span></div></div>
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/></svg><div><b>Easy Returns</b><span>Hassle-free support</span></div></div>
+  <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 16v-4M11 16V9M16 16V5"/><path d="M5 8l5-4 3 3 6-5"/></svg><div><b>Grow with GRO</b><span>For shoppers and sellers</span></div></div>
+</div></section>
 <footer class="sitefoot"><div class="wrap">
   <div class="fgrid">
-    <div class="fbrand"><img src="/brand/svg/gro-logo.svg" alt="Gro" width="120" height="38"><p>Compare prices across stores and buy at the lowest price.</p></div>
+    <div class="fbrand"><img src="/brand/svg/gro-logo-on-dark.svg" alt="GRO Commerce" width="150" height="46"><p>Shop, compare, sell and grow. India and global marketplace.</p></div>
     <nav aria-label="Legal and help"><b>Company</b><a href="/terms.html">Terms &amp; Conditions</a><a href="/privacy.html">Privacy Policy</a><a href="/delete-account.html">Delete your account</a></nav>
     <div><b>Good to know</b><p>We may earn a commission when you buy through links to other stores. Prices are collected from third parties and can change. We do not sell medicines; pharmacy links open the pharmacy's own site.</p></div>
   </div>
-  <div class="fbase">© 2026 Gro Sol Private Limited. All rights reserved. Gro and the Gro logo are trademarks of Gro Sol Private Limited.</div>
+  <div class="fbase">© 2026 Gro Sol Private Limited. All rights reserved. GRO Commerce and the GRO logo are trademarks of Gro Sol Private Limited.</div>
 </div></footer>
 
+<nav class="gh-tabs" aria-label="App"><button data-nav="home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Home</button><button data-nav="compare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>Compare</button><button data-nav="deals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>Deals</button><button data-tab="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg>Wishlist</button><button data-tab="account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg>Account</button></nav>
 <button class="totop" id="totop" aria-label="Back to top">↑</button>
 <div class="pdp" id="pdp" role="dialog" aria-modal="true" aria-labelledby="pdpTitle" hidden><div class="pdpcard" id="pdpcard"></div></div>
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 <script>
 const COUNTRIES={
   IN:{name:'India',locale:'en-IN',currency:'INR',soon:false,
@@ -782,14 +1091,8 @@ function matches(term){
   return PRODUCTS.filter(p=>{const h=' '+norm(p.n+' '+p.brand+' '+p.cat+' '+p.tags).replace(/[^a-z0-9]+/g,' ');return toks.every(t=>h.includes(' '+t))||cs.includes(p.cat);});
 }
 
-function renderNav(){
-  const items=[['home','Home'],...CATS.map(c=>['cat:'+c,lbl(c)]),['gro','Gro Collection'],['deals','Top savings']];
-  $('navcats').innerHTML=items.map(([k,l])=>{
-    const cur=(k==='home'&&view==='home')||(k==='gro'&&view==='gro')||(k==='deals'&&view==='results'&&sort==='save'&&!query&&cat==='All')||(k==='cat:'+cat&&view==='results'&&!query);
-    return `<button data-nav="${k}" aria-current="${cur}">${l}</button>`;}).join('');
-}
 function renderCountries(){
-  $('country').innerHTML=Object.entries(COUNTRIES).map(([k,v])=>`<option value="${k}" ${v.soon?'disabled':''} ${k===ck?'selected':''}>${v.name}</option>`).join('');
+  $('country').innerHTML=Object.entries(COUNTRIES).map(([k,v])=>`<option value="${k}" ${v.soon?'disabled':''} ${k===ck?'selected':''}>${v.name}${v.currency==='INR'?' (INR)':''}</option>`).join('');
 }
 function miniCard(p){
   return `<button class="mini" data-open="${p.id}">
@@ -799,34 +1102,12 @@ function miniCard(p){
       <span class="from">Lowest on ${STORES[p.low.k].n}</span>
       <span class="cmpbadge">Compare ${p.offers.length} stores</span></div></button>`;
 }
-function renderHome(){
-  clearInterval(timer);
-  const top=[...PRODUCTS].sort((a,b)=>b.save/b.high.v-a.save/a.high.v).slice(0,8);
-  const pop=['earbuds','anarkali kurta','gold earrings','running shoes','vitamin c serum','smartwatch','saree','power bank'];
-  
-  $('main').innerHTML=`
-  <section class="hero2">
-    <div class="copy"><h1>Find it cheapest.<br>Buy it on Gro.</h1>
-      <p>Search any product. We line up the stores side by side and deliver the lowest price to your door.</p>
-      <div class="pop">${pop.map(w=>`<button data-q="${w}">${w}</button>`).join('')}</div>${recent.length?`<div class="pop recent"><span class="fine">Recent</span>${recent.map(w=>`<button data-q="${esc(w)}">${esc(w)}</button>`).join('')}</div>`:''}</div>
-    <div class="stage3d" id="hero3d"><div class="stage" aria-hidden="true"><div class="fbscene"><div class="fbcard c1"><i style="background:#F8CB46"></i><b>Blinkit</b><em>LOWEST</em><span>₹50</span></div><div class="fbcard c2"><i style="background:#FF9900"></i><b>Amazon</b><span>₹99</span></div><div class="fbcard c3"><i style="background:#7B2FF7"></i><b>Zepto</b><span>₹116</span></div></div></div><p class="hint">Drag to turn it · tap an object to shop</p></div>
-  </section>
-  <section class="sec"><div class="expressband"><div><h2>24-hour delivery</h2><p>Every category from Zepto, Blinkit, Swiggy Instamart, BigBasket and more, delivered by the store within hours. Each store sets its own delivery time.</p><div class="pop">${QUICK.slice(0,8).map((t,i)=>`<button data-quick="${i}">${t.e} ${esc(t.n)}</button>`).join('')}</div><p style="margin:14px 0 0"><button class="btn" data-nav="cat:Express">Browse all ${QUICK.length} categories</button></p></div><div class="ebadges"><span>10–30 min</span><span>Same day</span><span>Next day</span></div></div></section>
-  <section class="sec"><h2>Shop by category</h2><div class="circles">${CATS.map(c=>`<button class="circ" data-nav="cat:${c}"><span class="c" aria-hidden="true">${CATEMOJI[c]}</span><b>${lbl(c)}</b></button>`).join('')}</div></section>
-  ${house.length?`<section class="sec"><div class="sech"><h2>Gro Collection</h2><button class="link" data-nav="gro">View all</button></div><div class="ggrid">${house.slice(0,4).map(gCard).join('')}</div></section>`:''}
-  ${live.on?'':`<section class="sec"><h2>Biggest price gaps</h2><div class="pgrid">${top.map(miniCard).join('')}</div></section>`}
-  <section class="sec"><h2>How Gro works</h2><div class="how">
-    <div><b>1. Search</b><span>Type any product. We find it across stores.</span></div>
-    <div><b>2. Compare</b><span>The lowest price is outlined in glowing green.</span></div>
-    <div><b>3. Check out on Gro</b><span>Add to cart and enter your delivery address.</span></div>
-    <div><b>4. We deliver</b><span>Gro buys from your chosen store and brings it home.</span></div></div></section>`;
-}
 function cmpCard(p){
   const opts=optionsFor(p),rows=p.offers.map((o,i)=>{
     const s=o.store?{n:o.store,c:storeColor(o.store)}:STORES[o.k],best=i===0;
     const red=REDIRECT.has(s.n),eta=o.delivery||ETA[s.n]||'',fast=o.fast||!!ETA[s.n];
     const buy=`<a class="btn sm go${best?'':' line'}" href="${esc(goHref(s.n,p.n,o.link))}" target="_blank" rel="noopener noreferrer nofollow sponsored" aria-label="Buy ${esc(p.n)} at ${esc(s.n)}">Buy ↗</a>`;
-    const add=red?'':`<button class="btn sm line cartadd" data-add="${esc(p.id)}:${esc(o.k)}" title="${opts.length?'Choose size and colour':'Add to Gro cart'}" aria-label="Add ${esc(p.n)} from ${esc(s.n)} to Gro cart">${CART_SVG}</button>`;
+    const add=red?'':`<button class="btn sm line cartadd" data-add="${esc(p.id)}:${esc(o.k)}" title="${opts.length?'Choose size and colour':'Add to GRO cart'}" aria-label="Add ${esc(p.n)} from ${esc(s.n)} to GRO cart">${CART_SVG}</button>`;
     return `<li class="srow${best?' best':''}"><span class="sname"><i class="dot" style="background:${s.c}"></i><b>${esc(s.n)}</b>${best&&p.offers.length>1?'<em class="low">Lowest</em>':''}${eta?`<small class="eta${fast?' fast':''}">${fast?'Fast · ':''}${esc(eta)}</small>`:''}</span><span class="pw"><span class="pp">${money(o.v)}</span>${best?'':`<small class="diff">+${money(o.v-p.low.v)}</small>`}</span><span class="acts">${buy}${add}</span></li>`;}).join('');
   const meta=p.live
     ?`<div class="stars">${p.rating?`<b>★ ${Number(p.rating).toFixed(1)}</b> · `:''}${p.rev?p.rev+' ratings · ':''}${p.offers.length} ${p.offers.length===1?'store':'stores'}</div>`
@@ -955,7 +1236,7 @@ function initHero(){
     mesh(new T.SphereGeometry(0.1,24,24),lime,gift).position.y=1.16;
     gift.position.set(0.6,0,1.6);gift.rotation.y=0.5;gift.scale.setScalar(0.95);gift.userData.action='Gifts';world.add(gift);anim.push({o:gift,y:0,a:0.06,s:1.3,d:0.15});
 
-    /* shopping bag with the Gro logo */
+    /* shopping bag with the GRO logo */
     const bag=new T.Group();
     rbox(1.25,1.45,0.62,0.07,pinkGloss,bag).position.y=0.725;
     for(const s of [-1,1]){const h=mesh(new T.TorusGeometry(0.3,0.03,16,56,Math.PI),cream,bag);h.position.set(0,1.45,s*0.18);}
@@ -1071,7 +1352,7 @@ function toggleSave(id){
   if(saved[id]){delete saved[id];toast('Removed from saved');}
   else{
     let s=null;
-    if(String(id).startsWith('gro-')){const h=house.find(x=>x.id===id);if(h)s={n:h.name,image:(h.images||[])[0]||'',e:'✨',price:h.price,store:'Gro',tile:'var(--tile-a)'};}
+    if(String(id).startsWith('gro-')){const h=house.find(x=>x.id===id);if(h)s={n:h.name,image:(h.images||[])[0]||'',e:'✨',price:h.price,store:'GRO',tile:'var(--tile-a)'};}
     else{const p=live.on?live.data.find(x=>x.id===id):PRODUCTS[+id];if(p)s={n:p.n,image:p.image||'',e:p.e||'🛍️',price:p.low.v,store:p.low.store||(STORES[p.low.k]&&STORES[p.low.k].n)||'',tile:p.tile};}
     if(!s)return;saved[id]=s;toast('Saved');
   }
@@ -1099,20 +1380,27 @@ let revealIO=null;
 function setupReveal(){
   if(typeof IntersectionObserver==='undefined'||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   if(!revealIO)revealIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revealIO.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px',threshold:0.04});
-  document.querySelectorAll('#main .sec,#main .gsec,#main .cmp,#main .gcard,#main .mini,#main .expressband').forEach(el=>{
+  document.querySelectorAll('#main .sec,#main .gsec,#main .cmp,#main .gcard,#main .mini,#main .expressband,#main .gh-hero,#main .gh-card,#main .gh-sell').forEach(el=>{
     if(el.dataset.rv)return;el.dataset.rv='1';el.classList.add('reveal');revealIO.observe(el);});
 }
+const TILT_SEL='.gcard,.mini,.cmp,.gh-deal,.gh-cat,.gh-card,.gh-sell';
 function setupEffects(){
   const main=$('main');
   if(typeof MutationObserver!=='undefined'&&main&&main.nodeType){let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;setupReveal();paintHearts();});}).observe(main,{childList:true});}
   const canTilt=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
   if(canTilt&&main&&main.addEventListener){
     main.addEventListener('pointermove',e=>{
-      const c=e.target.closest&&e.target.closest('.gcard,.mini,.cmp');if(!c)return;
-      const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,k=c.classList.contains('cmp')?2.2:7;
-      c.style.transform=`perspective(900px) rotateY(${(x-0.5)*k}deg) rotateX(${(0.5-y)*k}deg) translateY(-3px)`;
+      const c=e.target.closest&&e.target.closest(TILT_SEL);if(!c)return;
+      const ia=e.target.closest('button,a,input,select,textarea,summary');if(ia&&ia!==c)return;   /* never move things under a button the pointer is on */
+      const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,cl=c.classList;
+      const k=cl.contains('cmp')?2.2:cl.contains('gh-card')?1.5:cl.contains('gh-sell')?2.2:cl.contains('gh-cat')?11:cl.contains('gh-deal')?9:7,lift=(cl.contains('gh-card')||cl.contains('gh-sell'))?-2:-4;
+      c.style.transform=`perspective(1000px) rotateY(${(x-0.5)*k}deg) rotateX(${(0.5-y)*k}deg) translateY(${lift}px)`;
       c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');});
-    main.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest('.gcard,.mini,.cmp');if(c&&!c.contains(e.relatedTarget))c.style.transform='';});
+    let raf=0;
+    main.addEventListener('pointermove',e=>{const h=e.target.closest&&e.target.closest('.gh-hero');if(!h||raf)return;raf=requestAnimationFrame(()=>{raf=0;const sc=h.querySelector('.gh-scene');if(!sc)return;const r=h.getBoundingClientRect();
+      sc.style.setProperty('--mx',((e.clientX-r.left)/r.width-0.5).toFixed(3));sc.style.setProperty('--my',((e.clientY-r.top)/r.height-0.5).toFixed(3));});});
+    main.addEventListener('pointerleave',()=>{const sc=document.querySelector('.gh-scene');if(sc){sc.style.setProperty('--mx',0);sc.style.setProperty('--my',0);}});
+    main.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest(TILT_SEL);if(c&&!c.contains(e.relatedTarget))c.style.transform='';});
   }
   if(window.addEventListener)window.addEventListener('pointermove',ev=>{const r=document.documentElement;if(r&&r.style){r.style.setProperty('--px',(ev.clientX/innerWidth-0.5).toFixed(3));r.style.setProperty('--py',(ev.clientY/innerHeight-0.5).toFixed(3));}},{passive:true});
   const head=document.querySelector('header.top'),top=$('totop');
@@ -1148,7 +1436,7 @@ async function api(path,opts={}){
   return r;
 }
 function clearLocal(){['gro2-cart','gro2-snaps','gro3-saved','gro3-recent'].forEach(k=>{try{localStorage.removeItem(k);}catch(e){}});cart={};snaps={};saved={};recent=[];myOrders=null;renderCount();renderSavedCount();}
-function renderAccountBtn(){const b=$('openAccount');if(!b)return;b.hidden=!user;const n=$('acctName');if(n)n.textContent=user?String(user.name).split(' ')[0]:'';}
+function renderAccountBtn(){ if($('openAccount'))$('openAccount').style.display=user?'':'none';const b=$('openAccount');if(!b)return;b.hidden=!user;const n=$('acctName');if(n)n.textContent=user?String(user.name).trim().charAt(0).toUpperCase():'';}
 function setAuthErr(msg,focusId){const e=$('authErr');if(e)e.textContent=msg||'';if(focusId&&$(focusId)&&$(focusId).focus)$(focusId).focus();return false;}
 function renderRules(){
   const box=$('auRules');if(!box)return;const p=$('auPass').value;
@@ -1157,7 +1445,7 @@ function renderRules(){
 function setAuthMode(m){
   authMode=m;const su=m==='signup';
   $('tabLogin').setAttribute('aria-selected',String(!su));$('tabSignup').setAttribute('aria-selected',String(su));
-  $('authTitle').textContent=su?'Create your Gro account':'Log in to Gro';
+  $('authTitle').textContent=su?'Create your GRO Commerce account':'Log in to GRO Commerce';
   $('authSub').textContent=su?'Sign up to compare prices and shop from the cheapest store.':'Welcome back. Log in to continue.';
   $('fName').hidden=!su;$('auRules').hidden=!su;
   $('auPass').setAttribute('autocomplete',su?'new-password':'current-password');
@@ -1253,7 +1541,7 @@ function optionsFor(p){
   return normOpts(out);
 }
 const optText=sel=>Object.entries(sel).filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join(' · ');
-function addItem(key,snap,srcEl){snaps[key]=snap;saveSnaps();cart[key]=(cart[key]||0)+1;saveCart();renderCount();toast('Added to cart');flyToCart(srcEl);}
+function addItem(key,snap,srcEl,qty){snaps[key]=snap;saveSnaps();cart[key]=(cart[key]||0)+(qty||1);saveCart();renderCount();toast('Added to cart');flyToCart(srcEl);}
 const goHref=(store,title,link)=>live.on?`/api/go?store=${encodeURIComponent(store)}&q=${encodeURIComponent(title)}${link?'&u='+encodeURIComponent(link):''}`:storeUrl(store,title);
 const CART_SVG='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.7 12.4h10.6L21 7H6"/><circle cx="9.5" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>';
 
@@ -1269,12 +1557,29 @@ function pdpMain(){
   return (v&&v.image)||imgs[pdp.img]||imgs[0]||'';
 }
 function openPdp(p,kind,pre){
-  pdp={p,kind,sel:{},img:0,opts:optionsFor(p),err:'',pre:pre||{}};
+  pdp={p,kind,sel:{},img:0,opts:optionsFor(p),err:'',pre:pre||{},qty:1};
   pdp.opts.forEach(o=>{if(o.values.length===1)pdp.sel[o.name]=o.values[0].name;});
   renderPdp();$('pdp').hidden=false;document.body.classList.add('noscroll');
+  if(kind==='prod'&&p.live&&p.token&&!p.detail){p.detail='loading';renderPdp();loadDetails(p);}
   const c=$('pdp').querySelector('[data-pdpclose]');if(c&&c.focus)c.focus();
 }
-function closePdp(){pdp=null;const e=$('pdp');if(e)e.hidden=true;document.body.classList.remove('noscroll');}
+async function loadDetails(p){
+  p.detail='loading';
+  try{
+    const r=await api('/api/details?token='+encodeURIComponent(p.token));
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(d.error||'failed');
+    p.images=[...new Set([...(d.images||[]),...(p.images||[])])].slice(0,8);
+    if(d.description&&d.description.length>(p.description||'').length)p.description=d.description;
+    p.features=d.features||[];p.specs=d.specs||{};
+    if(d.variants&&d.variants.length&&pdp&&pdp.p===p&&!pdp.opts.length)pdp.opts=normOpts(d.variants);
+    const map=new Map(p.offers.map(o=>[o.store,o]));
+    for(const st of d.stores||[]){const cur=map.get(st.store);if(!cur||st.price<cur.v)map.set(st.store,{k:st.store,store:st.store,v:st.price,link:st.link||(cur&&cur.link)||'',delivery:st.delivery||'',fast:!!st.fast});}
+    p.offers=[...map.values()].sort((a,b)=>a.v-b.v);p.low=p.offers[0];p.high=p.offers[p.offers.length-1];p.save=p.high.v-p.low.v;p.detail='ok';p._dirty=true;
+  }catch(e){p.detail='err';}
+  if(pdp&&pdp.p===p)renderPdp();
+}
+function closePdp(){const was=pdp&&pdp.p;pdp=null;if(was&&was._dirty&&live.on&&view==='results'){was._dirty=false;renderLive();}const e=$('pdp');if(e)e.hidden=true;document.body.classList.remove('noscroll');}
 function renderPdp(){
   if(!pdp)return;
   const {p,kind}=pdp,gro=kind==='gro',title=gro?p.name:p.n,main=pdpMain(),imgs=pdpImages();
@@ -1289,21 +1594,23 @@ function renderPdp(){
   if(gro){
     const off=p.mrp>p.price?Math.round((1-p.price/p.mrp)*100):0;
     price=`<div class="pprice"><b>${money(p.price)}</b>${off?`<s>${money(p.mrp)}</s><em>${off}% off</em>`:''}</div>`;
-    buy=`<div class="pbuy"><button class="btn block" data-pgroadd>Add to cart</button><button class="btn line block" data-pgrobuy>Buy now</button></div><p class="fine">Sold and delivered by Gro Sol Private Limited.</p>`;
+    buy=`<div class="gh-qty" style="margin-top:10px"><button data-pqty="-1" aria-label="Fewer">−</button><span>${pdp.qty}</span><button data-pqty="1" aria-label="More">+</button></div><div class="pbuy"><button class="btn block" data-pgroadd>Add to Cart</button><button class="btn line block" data-pgrobuy>Buy Now</button></div><p class="fine">Estimated delivery ${C().delivery.eta}. Sold and delivered by Gro Sol Private Limited.</p>`;
   }else{
     price=`<div class="pprice"><b>From ${money(p.low.v)}</b><span class="fine">at ${esc(p.low.store||(STORES[p.low.k]&&STORES[p.low.k].n)||'')}</span>${p.mrp&&p.mrp>p.low.v?`<s>${money(p.mrp)}</s>`:''}</div>`;
     buy=`<div class="prows">${p.offers.map((o,i)=>{
       const s=o.store?{n:o.store,c:storeColor(o.store)}:STORES[o.k],red=REDIRECT.has(s.n),eta=o.delivery||ETA[s.n]||'',fast=o.fast||!!ETA[s.n];
       return `<div class="prow${i===0?' best':''}"><div class="pn"><i class="dot" style="background:${s.c}"></i><b>${esc(s.n)}</b>${i===0&&p.offers.length>1?'<em class="low">Lowest</em>':''}${eta?`<small class="eta${fast?' fast':''}">${fast?'Fast · ':''}${esc(eta)}</small>`:''}</div><div class="pp">${money(o.v)}</div>
-        <div class="pacts"><a class="btn sm go" href="${esc(goHref(s.n,p.n,o.link))}" target="_blank" rel="noopener noreferrer nofollow sponsored">Buy on ${esc(s.n)} ↗</a>${red?'':`<button class="btn sm line" data-padd="${esc(o.k)}">Add to Gro cart</button>`}</div></div>`;}).join('')}</div>
-      <p class="fine">“Buy” opens the store in a new tab, where you can also pick your size and colour. We may earn a commission at no cost to you. “Add to Gro cart” means Gro buys the item you choose above and delivers it; if that size or colour is unavailable we refund you.</p>`;
+        <div class="pacts"><a class="btn sm go" href="${esc(goHref(s.n,p.n,o.link))}" target="_blank" rel="noopener noreferrer nofollow sponsored">Buy on ${esc(s.n)} ↗</a>${red?'':`<button class="btn sm line" data-padd="${esc(o.k)}">Add to GRO cart</button>`}</div></div>`;}).join('')}</div>
+      <p class="fine">“Buy” opens the store in a new tab, where you can also pick your size and colour. We may earn a commission at no cost to you. “Add to GRO cart” means GRO buys the item you choose above and delivers it; if that size or colour is unavailable we refund you.</p>`;
   }
   const spec=gro&&p.details?`<dl class="spec">${Object.entries(p.details).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`:'';
-  const det=gro?`<details class="pdet" open><summary>Product details</summary>${p.description?`<p>${esc(p.description)}</p>`:''}${spec}</details>`:`<details class="pdet"><summary>About this price list</summary><p>Prices come from partner stores and can change. Final price, size availability and delivery are shown on the store's page.</p></details>`;
+  const feat=p.features||[],specs=p.specs||{},hl=p.highlights||[];
+  const det=gro?`<details class="pdet" open><summary>Product details</summary>${p.description?`<p>${esc(p.description)}</p>`:''}${spec}</details>`
+   :`<div class="pabout"><h3>About this product</h3>${p.description?`<p>${esc(p.description)}</p>`:(p.detail==='loading'?'<p class="fine">Loading product details…</p>':'<p class="fine">The full description is on the store\'s page. Tap Buy to read it there.</p>')}${feat.length?`<ul>${feat.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${hl.length?`<div class="hls">${hl.map(h=>`<span>${esc(h)}</span>`).join('')}</div>`:''}${Object.keys(specs).length?`<details class="pdet"><summary>Specifications</summary><dl class="spec">${Object.entries(specs).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`:''}${p.detail==='err'?'<p class="fine">More details could not be loaded right now.</p>':''}<p class="fine">Prices come from partner stores and can change. Final price, size availability and delivery are shown on the store\'s page.</p></div>`;
   const meta=!gro&&(p.rating||p.rev)?`<div class="stars">${p.rating?`<b>★ ${Number(p.rating).toFixed(1)}</b> · `:''}${p.rev?p.rev+' ratings · ':''}${p.offers.length} ${p.offers.length===1?'store':'stores'}</div>`:'';
   $('pdpcard').innerHTML=`<button type="button" class="x pdpx" data-pdpclose aria-label="Close product">×</button>
    <div class="pdpgrid"><div class="pgal"><div class="pmain">${mainHtml}</div>${thumbs}</div>
-   <div class="pinfo">${(p.brand||gro)?`<span class="brand">${esc(gro?'Gro Collection':p.brand)}</span>`:''}<h1 id="pdpTitle">${esc(title)}</h1>${meta}${price}${optHtml}${pdp.err?`<p class="perr" role="alert">${esc(pdp.err)}</p>`:''}${buy}${det}</div></div>`;
+   <div class="pinfo">${(p.brand||gro)?`<span class="brand">${esc(gro?'GRO Collection':p.brand)}</span>`:''}<h1 id="pdpTitle">${esc(title)}</h1>${meta}${price}${optHtml}${pdp.err?`<p class="perr" role="alert">${esc(pdp.err)}</p>`:''}${buy}${det}</div></div>`;
 }
 function pdpMissing(){return pdp.opts.filter(o=>!pdp.sel[o.name]).map(o=>o.name);}
 function pdpAddProduct(storeKey,goCheckout){
@@ -1311,7 +1618,7 @@ function pdpAddProduct(storeKey,goCheckout){
   const p=pdp.p,txt=optText(pdp.sel),srcEl=$('pdpcard').querySelector('.pmain');
   if(pdp.kind==='gro'){
     const key='gro:'+p.id+(txt?'|'+txt:'');
-    addItem(key,{n:p.name,e:'✨',image:pdpMain(),tile:'var(--tile-a)',store:'Gro',v:p.price,high:p.mrp||p.price,link:'',opts:txt},srcEl);
+    addItem(key,{n:p.name,e:'✨',image:pdpMain(),tile:'var(--tile-a)',store:'GRO',v:p.price,high:p.mrp||p.price,link:'',opts:txt},srcEl,pdp.qty);
   }else{
     const o=p.offers.find(x=>x.k===storeKey);if(!o)return;
     const key=p.id+':'+o.k+(txt?'|'+txt:'');
@@ -1330,12 +1637,171 @@ document.addEventListener('click',e=>{
   if((b=t.closest('[data-popt]'))){const [n,v]=b.dataset.popt.split('|');pdp.sel[n]=v;pdp.err='';renderPdp();return;}
   if((b=t.closest('[data-pthumb]'))){pdp.img=+b.dataset.pthumb;renderPdp();return;}
   if((b=t.closest('[data-padd]'))){pdpAddProduct(b.dataset.padd,false);return;}
+  if((b=t.closest('[data-pqty]'))){pdp.qty=Math.max(1,Math.min(20,pdp.qty+Number(b.dataset.pqty)));renderPdp();return;}
   if(t.closest('[data-pgroadd]')){pdpAddProduct(null,false);return;}
   if(t.closest('[data-pgrobuy]')){pdpAddProduct(null,true);return;}
 });
 document.addEventListener('pointermove',e=>{
   const m=e.target.closest&&e.target.closest('.pmain');if(!m)return;
   const r=m.getBoundingClientRect();m.style.setProperty('--zx',((e.clientX-r.left)/r.width*100)+'%');m.style.setProperty('--zy',((e.clientY-r.top)/r.height*100)+'%');
+});
+
+/* ---------- GRO Commerce: home page, account menu, seller form ---------- */
+const SV=(d,x='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${x}>${d}</svg>`;
+const I={
+ home:SV('<path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/>'),chev:SV('<path d="M6 9l6 6 6-6"/>','style="width:14px;height:14px"'),
+ search:SV('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'),heart:SV('<path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/>'),
+ cart:SV('<path d="M2 3h3l2.7 12.4h10.6L21 7H6"/><circle cx="9.5" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/>'),globe:SV('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'),
+ tag:SV('<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/>'),scale:SV('<path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>'),
+ shield:SV('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/>'),ret:SV('<path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/>'),
+ truck:SV('<path d="M2 6h11v10H2zM13 9h5l4 4v3h-9"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>'),chart:SV('<path d="M3 20h18M6 16l4-5 4 3 5-8"/>'),
+ check:SV('<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/>'),bolt:SV('<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'),
+ ext:SV('<path d="M7 17L17 7M9 7h8v8"/>','style="width:13px;height:13px"'),arrow:SV('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+ star:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>',
+ bell:SV('<path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4"/>'),box:SV('<path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/>'),
+ user:SV('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/>'),pin:SV('<path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>'),
+ card:SV('<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/>'),store:SV('<path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a3 3 0 0 0 5.3 1.9A3 3 0 0 0 14.7 10.9 3 3 0 0 0 20 9"/>'),
+ help:SV('<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'),gift:SV('<rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8C9 8 8 4 11 4c2 0 1 4 1 4zM12 8c3 0 4-4 1-4-2 0-1 4-1 4z"/>'),
+ wallet:SV('<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M16 13h3M3 10h18"/>'),sales:SV('<circle cx="12" cy="12" r="9"/><path d="M9 9.5c0-1.2 1.3-2 3-2s3 .8 3 2-1.3 1.8-3 2.2-3 1-3 2.3 1.300 2 3 2 3-.8 3-2"/>'),
+ cartS:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.7 12.4h10.6L21 7H6"/><circle cx="9.5" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>'
+};
+let FEATURED={sample:true,deals:[],compare:{stores:[]},direct:{features:[]}};
+async function loadFeatured(){try{const r=await fetch('/featured.json');if(r.ok){const j=await r.json();if(j&&j.deals)FEATURED=j;render();}}catch(e){}}
+const GCATS=[{n:'Mobiles & Tablets',img:'cat-mobile',q:'mobile phone'},{n:'Laptops & Computers',img:'cat-laptop',q:'laptop'},{n:'Audio & Wearables',img:'cat-audio',q:'headphones smartwatch'},
+ {n:'Home & Kitchen',img:'cat-kitchen',cat:'Home'},{n:'Fashion & Accessories',img:'cat-fashion',cat:'Fashion'},{n:'Beauty & Personal Care',img:'cat-beauty',cat:'Beauty'},
+ {n:'Toys & Kids',img:'cat-toys',cat:'Toys'},{n:'Books & Stationery',img:'cat-books',cat:'Books'},{n:'Sports & Fitness',img:'cat-sports',cat:'Sports'}];
+const HSLIDES=[
+ {t:'Discover, Compare &<br><em>Shop Worldwide</em>',p:'Compare prices from top stores or buy directly from trusted GRO sellers. In India and across the globe.'},
+ {t:'Find the<br><em>Best Price</em>',p:'Search any product and see every store side by side. The lowest price is always highlighted for you.'},
+ {t:'Sell with<br><em>GRO Commerce</em>',p:'List your products and reach shoppers in India and across the world.'}];
+let hslide=0,directQty=1;
+const storeMark=n=>({Amazon:'<span class="sm sm-amazon">amazon<i>.in</i></span>',Flipkart:'<span class="sm sm-fk">Flipkart</span>','Reliance Digital':'<span class="sm sm-rd">Reliance<b>Digital</b></span>',Croma:'<span class="sm sm-cr">croma</span>'}[n]||`<span class="sm">${esc(n)}</span>`);
+const groFrom=(o)=>({id:o.id,name:o.name,category:'Featured',price:o.price,mrp:o.mrp,images:['/art/'+o.img+'.svg'],description:o.description||'',details:o.details||{},options:[],tags:''});
+
+function sellerPreview(){
+  const menu=[['Dashboard',I.home,1],['Orders',I.box],['Products',I.tag],['Inventory',I.store],['Customers',I.user],['Analytics',I.chart],['Payouts',I.wallet]].map(([n,ic,on])=>`<span class="${on?'on':''}">${ic}${n}</span>`).join('');
+  return `<section class="gh-card gh-sd-card" style="grid-column:1/-1"><div class="gh-head"><svg class="gh-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${'<path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a3 3 0 0 0 5.3 1.9A3 3 0 0 0 14.7 10.9 3 3 0 0 0 20 9"/>'}</svg><h2>Seller Dashboard</h2><span class="grow"></span><span class="gh-prev">Preview</span></div>
+  <div class="gh-sd"><div class="gh-sd-menu">${menu}</div><div><h3>Dashboard</h3>
+  <div class="gh-stats"><div class="gh-stat">${I.sales}<div><b>₹12,48,500</b><small>Total Sales</small> <em>↑ 18%</em></div></div><div class="gh-stat">${I.cart}<div><b>326</b><small>Orders</small> <em>↑ 12%</em></div></div><div class="gh-stat">${I.star}<div><b>4.8</b><small>Seller Rating</small></div></div><div class="gh-stat">${I.box}<div><b>48</b><small>Active Products</small></div></div></div>
+  <div class="gh-sd2"><div class="gh-box"><h4>Sales Overview <span>Last 6 Months ⌄</span></h4>
+   <svg viewBox="0 0 330 130" width="100%" role="img" aria-label="Sample sales chart"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5B83D" stop-opacity=".55"/><stop offset="1" stop-color="#F5B83D" stop-opacity="0"/></linearGradient></defs>
+   ${[['₹5L',12],['₹4L',34],['₹3L',56],['₹2L',78],['₹1L',100]].map(([l,y])=>`<text x="2" y="${y+3}" font-size="8" fill="#5B6B8C">${l}</text><line x1="26" x2="326" y1="${y}" y2="${y}" stroke="#EFE2BC" stroke-width=".6"/>`).join('')}
+   <path d="M30 100 C55 104 70 94 92 96 S128 82 150 84 S190 66 212 62 S250 52 276 40 S302 30 316 20 V112 H30Z" fill="url(#sg)"/><path d="M30 100 C55 104 70 94 92 96 S128 82 150 84 S190 66 212 62 S250 52 276 40 S302 30 316 20" fill="none" stroke="#E0A020" stroke-width="2"/><circle cx="316" cy="20" r="3.5" fill="#fff" stroke="#E0A020" stroke-width="2"/>
+   <rect x="258" y="2" width="68" height="14" rx="4" fill="#F5B83D"/><text x="292" y="12" font-size="8" font-weight="700" fill="#0A2A66" text-anchor="middle">₹12,48,500</text>
+   ${['Jul','Aug','Sep','Oct','Nov','Dec'].map((m,i)=>`<text x="${34+i*56}" y="124" font-size="8" fill="#5B6B8C">${m}</text>`).join('')}</svg></div>
+  <div class="gh-box"><h4>Recent Orders</h4>${[['#GRO98421','₹3,499','Shipped','s'],['#GRO98420','₹12,999','Processing','p'],['#GRO98419','₹2,799','Delivered','d']].map(([i,a,s,c])=>`<div class="gh-ord"><span>${i}</span><b>${a}</b><span class="gh-tagst ${c}">${s}</span></div>`).join('')}</div></div></div></div></section>`;
+}
+function renderHome(){
+  clearInterval(timer);
+  const F=FEATURED,d=F.direct||{features:[]},c=F.compare||{stores:[]},sl=HSLIDES[hslide%HSLIDES.length];
+  const cats=GCATS.map((g,i)=>`<button class="gh-cat" data-gcat="${i}"><img src="/art/${g.img}.svg" alt="" loading="lazy" width="52" height="52">${esc(g.n)}</button>`).join('');
+  const deals=(F.deals||[]).map((x,i)=>`<article class="gh-deal"><span class="off">${x.off}% Off</span><button class="hrt" data-gsave="${i}" aria-pressed="${!!saved['f:'+x.id]}" aria-label="Save ${esc(x.name)}">${I.heart}</button><div class="pim"><img src="/art/${x.img}.svg" alt="" loading="lazy"></div><h3>${esc(x.name)}</h3><div class="gh-rate">${I.star}<b>${x.rating}</b> (${esc(x.reviews)})</div><div class="gh-price"><b>${money(x.price)}</b><s>${money(x.mrp)}</s></div><div class="acts"><button class="gbtn outline" data-gcompare="${i}">Compare Prices</button><button class="gbtn gold" data-gbuy="${i}">${I.cartS} Buy on GRO</button></div></article>`).join('');
+  const rows=(c.stores||[]).slice().sort((a,b)=>a.price-b.price).map((s,i)=>`<div class="gh-pc-row"><div>${storeMark(s.store)}${i===0?'<br><span class="gh-best">Best Price</span>':''}</div><div class="pr"><b>${money(s.price)}</b><small>✓ Free Delivery</small></div><a class="gbtn gold sm" href="${esc(goHref(s.store,c.query||c.name,''))}" target="_blank" rel="noopener noreferrer nofollow sponsored">Go to Store ${I.ext}</a></div>`).join('');
+  const strip=[[I.tag,'Price Comparison','Find the best price'],[I.cart,'Direct Shopping','Buy from GRO sellers'],[I.globe,'Global Shipping','India & International'],[I.shield,'Secure Payments','UPI, Cards, PayPal & More'],[I.ret,'Easy Returns','Hassle-free returns']].map(([ic,a,b])=>`<div>${ic}<div><b>${a}</b><span>${b}</span></div></div>`).join('');
+  $('main').innerHTML=`<div class="gh-grid">
+  <div class="gh-left">
+   <section class="gh-hero"><div class="gh-scene" aria-hidden="true"><div class="gh-scene-in"><img class="l bg" src="/art/hero-bg.svg" alt=""><img class="l pod" src="/art/hero-podium.svg" alt=""><img class="l lap" src="/art/hero-laptop.svg" alt=""><img class="l hp" src="/art/hero-headphones.svg" alt=""><img class="l bag" src="/art/hero-bag.svg" alt=""></div></div><div class="gh-hcopy"><h1>${sl.t}</h1><p>${sl.p}</p><div class="gh-cta"><button class="gbtn gold" data-nav="shop">Shop Now ${I.arrow}</button><button class="gbtn ghost" data-nav="compare">Compare Prices</button></div></div>
+    <div class="gh-dots" role="group" aria-label="Slides">${HSLIDES.map((s,i)=>`<button data-hslide="${i}" aria-label="Slide ${i+1}" aria-current="${i===hslide%HSLIDES.length}"></button>`).join('')}</div></section>
+   <section class="gh-card gh-strip" aria-label="Why GRO">${strip}</section>
+   <section class="gh-card"><div class="gh-head"><h2>Shop by Category</h2><span class="grow"></span><button class="gh-link" data-nav="shop">View All Categories ${I.arrow.replace('<svg','<svg style="width:15px;height:15px"')}</button></div><div class="gh-cats">${cats}</div></section>
+   <section class="gh-card"><div class="gh-head"><h2>Today’s Top Deals</h2><span class="gh-pill">${I.tag}Limited Time Offers</span><span class="grow"></span><button class="gh-link" data-nav="deals">View All Deals ${I.arrow.replace('<svg','<svg style="width:15px;height:15px"')}</button></div>${F.sample?'<p class="gh-note">Sample deals for preview. Prices shown are examples until live deals are connected.</p>':''}<div class="gh-deals">${deals}</div></section>
+  </div>
+  <div class="gh-rgrid">
+   <section class="gh-card" id="pricePanel"><div class="gh-head">${I.tag.replace('<svg','<svg class="gh-ico"')}<h2>Price Comparison</h2></div>
+    <div class="gh-pc-prod"><img src="/art/${c.img||'prod-iphone'}.svg" alt=""><div><b>${esc(c.name||'')}</b><div class="gh-rate">${I.star}<b>${c.rating||''}</b> (${esc(c.reviews||'')} reviews)</div></div></div>${rows}
+    <div class="gh-drop">${I.chart}<span>${esc(c.drop||'')}</span><button data-gtoast="Price history is coming soon">View Price History →</button></div></section>
+   <section class="gh-card gh-db"><div class="gh-head">${I.cart.replace('<svg','<svg class="gh-ico"')}<h2>Direct Buy on GRO</h2></div>
+    <div class="top"><img src="/art/${d.img||'prod-noise'}.svg" alt=""><div><h3>${esc(d.name||'')}</h3><div class="gh-rate">${I.star}<b>${d.rating||''}</b> (${esc(d.reviews||'')} reviews)</div><div class="big">${money(d.price||0)}<s>${money(d.mrp||0)}</s></div><span class="gh-off">${d.off||0}% Off</span></div></div>
+    <ul class="gh-ul">${(d.features||[]).map(f=>`<li>${I.check}${esc(f)}</li>`).join('')}</ul>
+    <div class="gh-qty"><button data-gqty="-1" aria-label="Fewer">−</button><span id="dq">${directQty}</span><button data-gqty="1" aria-label="More">+</button></div>
+    <div class="btns"><button class="gbtn gold" data-gdirect="add">${I.cartS} Add to Cart</button><button class="gbtn outline" data-gdirect="buy">${I.bolt.replace('<svg','<svg style="width:15px;height:15px"')} Buy Now</button></div></section>
+   ${sellerPreview()}
+   <section class="gh-sell" style="grid-column:1/-1"><div><h2>Become a GRO Seller</h2><p>Reach customers in India and globally. List, sell and grow your business with GRO.</p><button class="gbtn gold" data-nav="sell">Start Selling ${I.arrow}</button></div><img src="/art/seller-boxes.svg" alt=""></section>
+  </div></div>`;
+}
+function renderNav(){
+  document.querySelectorAll('.gh-nav [data-nav],.gh-tabs [data-nav]').forEach(b=>{
+    const k=b.dataset.nav,cur=(k==='home'&&view==='home')||(k==='gro'&&view==='gro')||(k==='deals'&&view==='results'&&sort==='save'&&!query&&cat==='All');
+    b.setAttribute('aria-current',String(cur));});
+  const m=$('shopMenu');if(m)m.innerHTML=CATS.map(c=>`<button data-nav="cat:${c}">${esc(lbl(c))}</button>`).join('')+'<button data-nav="gro">GRO Collection</button>';
+}
+
+/* account menu (as in the app design) */
+let acctView='menu',acctSoon='',sellApp;
+function renderAccount(sh){
+  const back=t=>`<div class="backrow"><button data-acct="menu" aria-label="Back">‹</button><h2 id="sheetTitle" style="margin:0;font-size:20px">${t}</h2><button class="x" data-close aria-label="Close" style="margin-left:auto">×</button></div>`;
+  if(acctView==='orders'){sh.innerHTML=back('My Orders')+`<div id="myOrders">${ordersHtml()}</div>`;return;}
+  if(acctView==='soon'){sh.innerHTML=back(esc(acctSoon))+`<div class="soon"><img src="/brand/svg/gro-leaf.svg" alt=""><p><b>${esc(acctSoon)}</b> is coming soon.</p><p class="fine">We are building this feature. Thank you for your patience.</p></div>`;return;}
+  if(acctView==='refer'){const code=('GRO'+String(user.id).replace(/-/g,'').slice(0,6)).toUpperCase();
+    sh.innerHTML=back('Refer & Earn')+`<div class="soon">${I.gift.replace('<svg','<svg style="width:54px;height:54px;color:#D9951A"')}<p><b>Invite friends and get ₹250 GRO credits</b></p><p class="fine">Share your code <b>${code}</b>. Referral credits will be added after your friend’s first delivered order. Credit tracking is being set up and will start when payments go live.</p><p><button class="gbtn gold" data-copy="${code}">Copy my code</button></p></div>`;return;}
+  if(acctView==='help'){sh.innerHTML=back('Help & Support')+`<div class="soon"><p>Questions about an order or your account?</p><p class="fine">Read our <a href="/terms.html" target="_blank" rel="noopener">Terms</a>, <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and the Grievance Officer details inside the Terms.</p></div>`;return;}
+  const row=(k,ic,t,hl)=>`<button data-acct="${k}" class="${hl?'hl':''}">${ic}${t}${I.arrow.replace('<svg','<svg class="go"')}</button>`;
+  sh.innerHTML=`<div class="backrow"><h2 id="sheetTitle" style="margin:0">My Account</h2><button class="x" data-close aria-label="Close" style="margin-left:auto">×</button></div>
+  <div class="acct"><div style="display:flex;gap:12px;align-items:center"><div class="avatar" aria-hidden="true">${esc(user.name.charAt(0).toUpperCase())}</div><div><b>${esc(user.name)}</b><br><span class="verified">GRO Member</span><br><span class="fine">${esc(user.email)}</span></div></div></div>
+  <div class="acctlist">${row('orders',I.box,'My Orders')}${row('wishlist',I.heart,'My Wishlist')}${row('alerts',I.bell,'Price Alerts')}${row('addresses',I.pin,'My Addresses')}${row('payments',I.card,'Payment Methods')}${row('sell',I.store,'Sell on GRO',1)}${row('help',I.help,'Help & Support')}</div>
+  <button class="refer" data-acct="refer">${I.gift}<div><b>Refer & Earn</b><span>Invite friends and get ₹250 GRO credits</span></div></button>
+  <details class="acd"><summary>Change password</summary><form id="pwForm" novalidate>
+    <label class="fl" for="pw-cur">Current password</label><input class="inp" id="pw-cur" type="password" autocomplete="current-password" maxlength="128">
+    <label class="fl" for="pw-new">New password</label><input class="inp" id="pw-new" type="password" autocomplete="new-password" maxlength="128">
+    <div class="err" id="pw-msg" role="status"></div><button class="btn block" type="submit">Update password</button></form></details>
+  <button class="btn line block" data-logout style="margin-top:14px">Log out</button>
+  <details class="acd"><summary>Delete my account</summary><p class="fine">This permanently deletes your login. Past orders are kept for our records.</p>
+    <form id="delForm" novalidate><label class="fl" for="del-pw">Your password</label><input class="inp" id="del-pw" type="password" autocomplete="current-password" maxlength="128"><div class="err" id="del-msg" role="status"></div><button class="btn line block" type="submit">Delete account</button></form></details>`;
+}
+/* sell on GRO */
+const SELL_CATS=['Fashion & Accessories','Jewellery','Beauty & Personal Care','Electronics & Gadgets','Home & Kitchen','Grocery & Food','Toys & Kids','Books & Stationery','Sports & Fitness','Health & Wellness','Other'];
+function renderSell(sh){
+  const head=`<div class="backrow"><h2 id="sheetTitle" style="margin:0">Sell on GRO</h2><button class="x" data-close aria-label="Close" style="margin-left:auto">×</button></div>`;
+  if(!live.on){sh.innerHTML=head+'<div class="soon"><p>Seller sign-up opens when the live site is connected.</p></div>';return;}
+  if(sellApp===undefined){sh.innerHTML=head+'<p class="fine">Loading…</p>';return;}
+  if(sellApp){sh.innerHTML=head+`<div class="soon"><img src="/brand/svg/gro-leaf.svg" alt=""><p><b>Application received</b></p><p class="fine">${esc(sellApp.business||'Your business')} is in our queue (status: ${esc(sellApp.status)}). We will contact you on the phone number you gave.</p></div>`;return;}
+  sh.innerHTML=head+`<p class="fine">Tell us about your business. We will review it and contact you. Seller tools are rolling out in stages.</p>
+  <form id="sellForm" class="sellform" novalidate>
+   <div class="field"><label for="sf-business">Business name</label><input id="sf-business" maxlength="120" autocomplete="organization"></div>
+   <div class="field"><label for="sf-contact">Your name</label><input id="sf-contact" maxlength="80" autocomplete="name" value="${esc(user?user.name:'')}"></div>
+   <div class="field"><label for="sf-phone">Mobile number</label><input id="sf-phone" inputmode="numeric" maxlength="10" autocomplete="tel"></div>
+   <div class="field"><label for="sf-city">City</label><input id="sf-city" maxlength="80" autocomplete="address-level2"></div>
+   <div class="field"><label for="sf-cat">What do you sell?</label><select id="sf-cat">${SELL_CATS.map(c=>`<option>${esc(c)}</option>`).join('')}</select></div>
+   <div class="field"><label for="sf-gst">GSTIN (optional)</label><input id="sf-gst" maxlength="15" style="text-transform:uppercase"></div>
+   <div class="field"><label for="sf-about">About your products (optional)</label><textarea id="sf-about" maxlength="600"></textarea></div>
+   <p class="autherr" id="sf-err" role="alert"></p><button class="btn block" type="submit" id="sf-btn">Submit application</button></form>`;
+}
+async function loadSellApp(){
+  sellApp=undefined;if(!live.on){renderSheet();return;}
+  try{const r=await api('/api/sellers/mine');const j=await r.json().catch(()=>({}));sellApp=r.ok?(j.application||null):null;}catch(e){sellApp=null;}
+  if(sheetView==='sell')renderSheet();
+}
+async function sellSubmit(){
+  const v=id=>($(id).value||'').trim(),err=$('sf-err'),btn=$('sf-btn');
+  const body={business:v('sf-business'),contact:v('sf-contact'),phone:v('sf-phone'),city:v('sf-city'),category:v('sf-cat'),gstin:v('sf-gst'),about:v('sf-about')};
+  err.textContent='';btn.disabled=true;btn.textContent='Submitting…';
+  try{const r=await api('/api/sellers/apply',{method:'POST',body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));
+    if(r.ok){sellApp={status:'new',business:body.business};renderSheet();toast('Application received');return;}
+    err.textContent=j.error||'Could not submit. Please try again.';}
+  catch(e){err.textContent='Could not reach the server. Please try again.';}
+  btn.disabled=false;btn.textContent='Submit application';
+}
+/* clicks for the new design */
+document.addEventListener('click',e=>{
+  const t=e.target;if(!t.closest)return;let b;
+  if((b=t.closest('[data-hslide]'))){hslide=+b.dataset.hslide;renderHome();return;}
+  if((b=t.closest('[data-gcat]'))){const g=GCATS[+b.dataset.gcat];g.q?go(g.q,''):go('',g.cat);return;}
+  if((b=t.closest('[data-gcompare]'))){const x=FEATURED.deals[+b.dataset.gcompare];if(x)go(x.query||x.name,'');return;}
+  if((b=t.closest('[data-gbuy]'))){const x=FEATURED.deals[+b.dataset.gbuy];if(x)openPdp(groFrom(x),'gro');return;}
+  if((b=t.closest('[data-gsave]'))){const x=FEATURED.deals[+b.dataset.gsave];if(!x)return;const k='f:'+x.id;
+    if(saved[k]){delete saved[k];toast('Removed from saved');}else{saved[k]={n:x.name,image:'/art/'+x.img+'.svg',e:'',price:x.price,store:'GRO',tile:'var(--tile-a)'};toast('Saved');}
+    persistSaved();renderSavedCount();b.setAttribute('aria-pressed',String(!!saved[k]));return;}
+  if((b=t.closest('[data-gqty]'))){directQty=Math.max(1,Math.min(20,directQty+Number(b.dataset.gqty)));const q=$('dq');if(q)q.textContent=directQty;return;}
+  if((b=t.closest('[data-gdirect]'))){const d=FEATURED.direct;if(!d||!d.id)return;
+    addItem('gro:'+d.id,{n:d.name,e:'🎧',image:'/art/'+d.img+'.svg',tile:'var(--tile-a)',store:'GRO',v:d.price,high:d.mrp||d.price,link:''},b.closest('.gh-db').querySelector('img'),directQty);
+    if(b.dataset.gdirect==='buy')openSheet('cart');return;}
+  if((b=t.closest('[data-gtoast]'))){toast(b.dataset.gtoast);return;}
+  if((b=t.closest('[data-acct]'))){const k=b.dataset.acct;
+    if(k==='wishlist'){openSheet('saved');return;}if(k==='sell'){openSheet('sell');return;}
+    if(['alerts','addresses','payments'].includes(k)){acctSoon={alerts:'Price Alerts',addresses:'My Addresses',payments:'Payment Methods'}[k];acctView='soon';renderSheet();return;}
+    acctView=k;renderSheet();if(k==='orders')loadMyOrders();return;}
+  if((b=t.closest('[data-copy]'))){try{navigator.clipboard.writeText(b.dataset.copy);toast('Code copied');}catch(x){toast(b.dataset.copy);}return;}
+  if((b=t.closest('[data-tab]'))){const k=b.dataset.tab;if(k==='saved')openSheet('saved');else if(user)openSheet('account');else if(live.on)showGate('login');else toast('Log in to see your account');return;}
 });
 
 let house=[];
@@ -1351,7 +1817,7 @@ function gCard(h){
   const thumbs=imgs.length>1?`<div class="thumbs">${imgs.map(u=>`<img src="${esc(u)}" alt="" data-src="${esc(u)}" onclick="this.closest('.gcard').querySelector('.gimg img').src=this.dataset.src">`).join('')}</div>`:'';
   const spec=h.details?`<dl class="spec">${Object.entries(h.details).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`:'';
   return `<article class="gcard"><div class="gimg" data-pdpgro="${esc(h.id)}"><button class="heart" data-save="${esc(h.id)}" aria-pressed="${!!saved[h.id]}" aria-label="Save ${esc(h.name)}">♥</button>${main}</div>${thumbs}
-    <div class="gb"><span class="gtag">Gro Collection</span>${h.sample?'<span class="fine">Sample item</span>':''}
+    <div class="gb"><span class="gtag">GRO Collection</span>${h.sample?'<span class="fine">Sample item</span>':''}
       <h3><button type="button" class="ptitle" data-pdpgro="${esc(h.id)}">${esc(h.name)}</button></h3>
       <div class="pr"><b>${money(h.price)}</b>${off?`<s>${money(h.mrp)}</s><em>${off}% off</em>`:''}</div>
       <details><summary>Details</summary>${h.description?`<p class="fine" style="margin-top:6px">${esc(h.description)}</p>`:''}${spec}</details>
@@ -1359,16 +1825,16 @@ function gCard(h){
 }
 function medNote(){
   const med=(!live.on&&cat==='Medicines')||(live.on&&!live.loading&&live.data.some(p=>p.pharma));
-  return med?`<p class="medbanner"><b>About medicines.</b> Gro compares prices from licensed online pharmacies. We do not sell or deliver medicines: you complete your purchase on the pharmacy’s site. Prescription medicines need a valid prescription. This is not medical advice; follow the label and your doctor’s instructions.</p>`:'';
+  return med?`<p class="medbanner"><b>About medicines.</b> GRO compares prices from licensed online pharmacies. We do not sell or deliver medicines: you complete your purchase on the pharmacy’s site. Prescription medicines need a valid prescription. This is not medical advice; follow the label and your doctor’s instructions.</p>`:'';
 }
 function houseHtml(){
   const list=query?houseMatch(query):(cat==='All'?[]:house.filter(h=>h.category===cat));
   if(!list.length)return '';
-  return `<section class="gsec"><div class="sech"><h2>From the Gro Collection</h2></div><div class="ggrid">${list.slice(0,8).map(gCard).join('')}</div></section>`;
+  return `<section class="gsec"><div class="sech"><h2>From the GRO Collection</h2></div><div class="ggrid">${list.slice(0,8).map(gCard).join('')}</div></section>`;
 }
 function renderGro(){
   clearInterval(timer);
-  $('main').innerHTML=`<section class="sec" style="margin-top:26px"><h2>Gro Collection</h2><p class="fine" style="margin-bottom:16px">Designed and sold by Gro.</p>${house.length?`<div class="ggrid">${house.map(gCard).join('')}</div>`:'<p class="empty">Our collection is coming soon.</p>'}</section>`;
+  $('main').innerHTML=`<section class="sec" style="margin-top:26px"><h2>GRO Collection</h2><p class="fine" style="margin-bottom:16px">Designed and sold by GRO.</p>${house.length?`<div class="ggrid">${house.map(gCard).join('')}</div>`:'<p class="empty">Our collection is coming soon.</p>'}</section>`;
 }
 async function moreStores(id,btn){
   const p=live.data.find(x=>x.id===id);if(!p)return;
@@ -1387,7 +1853,7 @@ async function moreStores(id,btn){
 function toProduct(p,i){
   const offers=p.offers.map(o=>({k:o.store,store:o.store,v:o.price,link:o.link,delivery:o.delivery||'',fast:!!o.fast})).sort((a,b)=>a.v-b.v);
   const low=offers[0],high=offers[offers.length-1];
-  return {id:p.id,live:true,pharma:offers.length>0&&offers.every(o=>PHARMA.has(o.store)),brand:'',n:p.title,e:'🛍️',image:p.image,tile:i%2?'var(--tile-b)':'var(--tile-a)',mrp:0,rating:p.rating||0,rev:p.reviews||0,offers,low,high,save:high.v-low.v,off:0};
+  return {id:p.id,live:true,images:p.images||[],description:p.description||'',highlights:p.highlights||[],token:p.token||'',pharma:offers.length>0&&offers.every(o=>PHARMA.has(o.store)),brand:'',n:p.title,e:'🛍️',image:p.image,tile:i%2?'var(--tile-b)':'var(--tile-a)',mrp:0,rating:p.rating||0,rev:p.reviews||0,offers,low,high,save:high.v-low.v,off:0};
 }
 async function runLive(q){
   live.q=q;live.loading=true;live.error='';live.data=[];storeSel=new Set();render();
@@ -1452,7 +1918,7 @@ function renderResults(){
    </section></div>`;
   $('sort').value=sort;
 }
-function render(){renderNav();view==='home'?renderHome():view==='gro'?renderGro():renderResults();if(view==='home')initHero();else disposeHero();}
+function render(){document.body.setAttribute('data-view',view);renderNav();view==='home'?renderHome():view==='gro'?renderGro():renderResults();}
 function go(q,c){if(q)pushRecent(q);query=q||'';cat=c||'All';subs=new Set();onlyFast=false;quickMode=!q&&c==='Express';quickSel='';maxP=12000;if(!q&&!c)sort='rel';view='results';$('q').value=query;hideSugg();
   if(live.on)runLive(query||CATQ[cat]||'best deals');else render();
   window.scrollTo({top:0});}
@@ -1470,19 +1936,8 @@ function hideSugg(){$('sugg').classList.remove('open');}
 
 function renderSheet(){
   const sh=$('sheet');
-  if(sheetView==='account'&&user){
-    sh.innerHTML=`<h2 id="sheetTitle">My account <button class="x" data-close aria-label="Close">×</button></h2>
-    <div class="acct"><div class="avatar" aria-hidden="true">${esc(user.name.charAt(0).toUpperCase())}</div><div><b>${esc(user.name)}</b><br><span class="fine">${esc(user.email)}</span></div></div>
-    <h3 class="acth">My orders</h3><div id="myOrders">${ordersHtml()}</div>
-    <details class="acd"><summary>Change password</summary><form id="pwForm" novalidate>
-      <label class="fl" for="pw-cur">Current password</label><input class="inp" id="pw-cur" type="password" autocomplete="current-password" maxlength="128">
-      <label class="fl" for="pw-new">New password</label><input class="inp" id="pw-new" type="password" autocomplete="new-password" maxlength="128">
-      <div class="err" id="pw-msg" role="status"></div><button class="btn block" type="submit">Update password</button></form></details>
-    <button class="btn line block" data-logout style="margin-top:14px">Log out</button>
-    <details class="acd"><summary>Delete my account</summary><p class="fine">This permanently deletes your login. Past orders are kept for our records.</p>
-      <form id="delForm" novalidate><label class="fl" for="del-pw">Your password</label><input class="inp" id="del-pw" type="password" autocomplete="current-password" maxlength="128"><div class="err" id="del-msg" role="status"></div><button class="btn line block" type="submit">Delete account</button></form></details>`;
-    return;
-  }
+  if(sheetView==='account'&&user){renderAccount(sh);return;}
+  if(sheetView==='sell'){renderSell(sh);return;}
   if(sheetView==='saved'){
     const ids=Object.keys(saved);
     sh.innerHTML=`<h2 id="sheetTitle">Saved items <button class="x" data-close aria-label="Close saved items">×</button></h2>`+
@@ -1494,7 +1949,7 @@ function renderSheet(){
     const keys=Object.keys(cart),t=totals();
     sh.innerHTML=`<h2 id="sheetTitle">Your cart <button class="x" data-close aria-label="Close cart">×</button></h2>`+
     (keys.length?keys.map(k=>{const o=offerOf(k),q=cart[k];return `<div class="ln"><div class="t" style="background:${o.p.tile}" aria-hidden="true">${thumb(o.p)}</div>
-      <div><h3>${esc(o.p.n)}</h3><small>Gro buys from ${esc(o.store)}${o.opts?' · '+esc(o.opts):''}</small>
+      <div><h3>${esc(o.p.n)}</h3><small>GRO buys from ${esc(o.store)}${o.opts?' · '+esc(o.opts):''}</small>
       <div class="qty"><button class="q" data-dec="${k}" aria-label="Fewer">−</button><span>${q}</span><button class="q" data-inc="${k}" aria-label="More">+</button> <button class="link" data-rm="${k}">Remove</button></div></div>
       <strong>${money(o.v*q)}</strong></div>`;}).join('')+
       `<div class="sum"><div><span>Items</span><span>${money(t.sub)}</span></div><div><span>Delivery</span><span>${t.fee?money(t.fee):'Free'}</span></div>
@@ -1527,7 +1982,7 @@ function renderSheet(){
       <button class="btn block" data-close>Continue shopping</button>`;
   }
 }
-function openSheet(v){sheetView=v||'cart';renderSheet();$('overlay').classList.add('open');const f=$('sheet').querySelector('[data-close]');if(f)f.focus();if(v==='account')loadMyOrders();}
+function openSheet(v){sheetView=v||'cart';if(v==='account')acctView='menu';if(v==='sell')loadSellApp();renderSheet();$('overlay').classList.add('open');const f=$('sheet').querySelector('[data-close]');if(f)f.focus();}
 function closeSheet(){$('overlay').classList.remove('open');$('openCart').focus();}
 function renderCount(){$('cartN').textContent=count();}
 
@@ -1548,6 +2003,9 @@ document.addEventListener('click',e=>{
   if((b=t.closest('[data-nav]'))){const k=b.dataset.nav;
     if(k==='home'){view='home';query='';cat='All';$('q').value='';render();window.scrollTo({top:0});}
     else if(k==='gro'){view='gro';query='';cat='All';$('q').value='';render();window.scrollTo({top:0});}
+    else if(k==='compare'){view='home';render();window.scrollTo({top:0});setTimeout(()=>{const p=$('pricePanel');if(p&&p.scrollIntoView)p.scrollIntoView({behavior:'smooth',block:'center'});const q=$('q');if(q&&q.focus)q.focus();},60);}
+    else if(k==='sell'){openSheet('sell');}
+    else if(k==='shop'){go('','');}
     else if(k==='deals'){sort='save';go('','');sort='save';render();}
     else if(k.startsWith('cat:')){go('',k.slice(4));}
     return;}
@@ -1570,7 +2028,7 @@ document.addEventListener('click',e=>{
   if((b=t.closest('[data-addgro]'))){
     const h=house.find(x=>x.id===b.dataset.addgro);if(!h)return;
     if(optionsFor(h).length){openPdp(h,'gro');return;}
-    addItem('gro:'+h.id,{n:h.name,e:'✨',image:(h.images||[])[0]||'',tile:'var(--tile-a)',store:'Gro',v:h.price,high:h.mrp||h.price,link:''},b.closest('.gcard')?b.closest('.gcard').querySelector('.gimg'):null);return;}
+    addItem('gro:'+h.id,{n:h.name,e:'✨',image:(h.images||[])[0]||'',tile:'var(--tile-a)',store:'GRO',v:h.price,high:h.mrp||h.price,link:''},b.closest('.gcard')?b.closest('.gcard').querySelector('.gimg'):null);return;}
   if(t.closest('[data-retry]')){runLive(live.q);return;}
   if(t.closest('[data-close]')||t.id==='overlay'){closeSheet();return;}
   if((b=t.closest('[data-inc]'))){cart[b.dataset.inc]++;saveCart();renderCount();renderSheet();return;}
@@ -1582,6 +2040,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('submit',async e=>{
   if(e.target.id==='sform'){e.preventDefault();go($('q').value.trim(),'');return;}
   if(e.target.id==='authForm'){e.preventDefault();authSubmit();return;}
+  if(e.target.id==='sellForm'){e.preventDefault();sellSubmit();return;}
   if(e.target.id==='pwForm'){e.preventDefault();pwSubmit();return;}
   if(e.target.id==='delForm'){e.preventDefault();delSubmit();return;}
   if(e.target.id!=='addrForm')return;
@@ -1620,7 +2079,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(pdp)closePdp();e
 $('openCart').onclick=()=>openSheet('cart');
 $('country').addEventListener('change',e=>{if(COUNTRIES[e.target.value].soon){e.target.value=ck;toast('Coming soon');}});
 
-renderCountries();renderCount();renderSavedCount();setupEffects();render();
+renderCountries();renderCount();renderSavedCount();setupEffects();render();loadFeatured();
+if($('shipto'))$('shipto').addEventListener('change',e=>{if(e.target.selectedIndex>0||true){toast('Shipping outside India is coming soon');e.target.selectedIndex=0;}});
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));}
 fetch('/gro-collection.json').then(r=>r.ok?r.json():[]).then(d=>{const a=Array.isArray(d)?d:(d.items||[]);house=a.filter(h=>h&&h.id&&h.name&&Number(h.price)>0).map(h=>({...h,price:Number(h.price),mrp:Number(h.mrp)||0}));render();}).catch(()=>{});
 (async()=>{

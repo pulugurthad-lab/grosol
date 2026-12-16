@@ -1,16 +1,16 @@
 {
   "id": "/",
-  "name": "Gro - compare prices, buy cheapest",
-  "short_name": "Gro",
-  "description": "Compare prices across stores and buy at the lowest price.",
+  "name": "GRO Commerce: Shop, Compare, Sell, Grow",
+  "short_name": "GRO Commerce",
+  "description": "India and global marketplace: compare prices across stores, buy directly from GRO sellers, and sell your products.",
   "lang": "en-IN",
   "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FFFFFF",
-  "theme_color": "#E01E5A",
+  "background_color": "#0A2A66",
+  "theme_color": "#0A2A66",
   "categories": [
     "shopping"
   ],

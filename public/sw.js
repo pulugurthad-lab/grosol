@@ -1,6 +1,6 @@
 // Gro service worker: keeps the app shell available offline. It never touches /api/ (login and orders).
-const CACHE = 'gro-shell-v1';
-const SHELL = ['/', '/offline.html', '/manifest.webmanifest', '/favicon.svg', '/icon-192.png', '/icon-512.png', '/brand/svg/gro-logo.svg', '/legal.css'];
+const CACHE = 'gro-shell-v2';
+const SHELL = ['/', '/offline.html', '/manifest.webmanifest', '/favicon.svg', '/icon-192.png', '/icon-512.png', '/brand/svg/gro-logo.svg', '/legal.css', '/art/logo-on-dark.svg', '/art/hero.svg', '/featured.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
