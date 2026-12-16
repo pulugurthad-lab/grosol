@@ -1,4 +1,11 @@
-# Used for local development only (npm run dev).
-# Do NOT add pages_build_output_dir here: that would make Cloudflare use this file for production.
 name = "gro"
+main = "src/worker.js"
 compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[kv_namespaces]]
+binding = "ORDERS"
